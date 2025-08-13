@@ -1,0 +1,1426 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - hr_policies
+  - safety_protocols
+  - registration_policy
+  - ppe_information
+  - report_safety_incident
+  - safety_training
+  - emergency_procedures
+  - machine_safety
+  - safety_equipment_usage
+  - chemical_safety
+  - covid_safety
+  - accident_prevention
+  - safety_certifications
+  - safety_compliance
+  - safety_audits
+  - safety_first_policy
+  - general_workplace_safety
+  - salary_date
+  - payslip_query
+  - access_salary_statement
+  - payroll_process
+  - salary_incorrect
+  - bonus_calculation
+  - tax_deductions
+  - update_bank_details
+  - salary_structure
+  - increment_date
+  - raise_payroll_query
+  - salary_not_received
+  - pf_deductions
+  - salary_history
+  - reimbursement_process
+  - overtime_payment
+  - variable_pay
+  - general_salary_info
+  - safety
+  - payroll
+  - benefits
+  - leave_application
+  - training
+  - company_info
+  - products
+  - product_info
+  - location
+  - password_reset
+  - work_schedule
+  - it_support
+  - out_of_scope
+  # New HR pol
+  - general_code_of_conduct
+  - code_of_conduct_location
+  - ethical_guidelines
+  - employee_behavior
+  - violations_of_conduct
+  - overview_performance_management
+  - appraisal_process
+  - rating_criteria
+  - disagree_with_rating
+  - performance_goal_setting
+  - performance_improvement_plan
+  - team_feedback
+  - performance_metrics
+  - hiring_process_overview
+  - job_application
+  - interview_process
+  - recruitment_timeline
+  - referral_program
+  - onboarding_process
+  - candidate_expectations
+  - campus_recruitment
+  - background_checks
+  - onboarding_overview
+  - first_day_experience
+  - orientation_programs
+  - onboarding_duration
+  - onboarding_training
+  - buddy_system
+  - onboarding_documentation
+  - first_week_expectations
+  - tech_setup
+  - onboarding_benefits
+  - onboarding_support_contact
+  - harassment_policy_overview
+  - harassment_reporting
+  - harassment_types
+  - harassment_investigation
+  - harassment_protection
+  - harassment_training
+  - diversity_overview
+  - diversity_initiatives
+  - inclusion_practices
+  - diversity_metrics
+  - support_for_diverse_groups
+  - discrimination_reporting
+  - grievance_filing_process
+  - grievance_types_salary
+  - grievance_types_workplace_issues
+  - grievance_types_manager
+  - grievance_types_discrimination
+  - grievance_types_working_conditions
+  - grievance_types_peer_conflict
+  - grievance_timeline
+  - grievance_confidentiality
+  - grievance_escalation
+  - grievance_committee
+  - grievance_whistleblower
+  - disciplinary_overview
+  - disciplinary_attendance_violation
+  - disciplinary_misconduct
+  - disciplinary_gross_misconduct
+  - disciplinary_performance_warning
+  - disciplinary_integrity_violation
+  - disciplinary_insubordination
+  - disciplinary_verbal_warning
+  - disciplinary_warning_policy
+  - disciplinary_appeal
+  - disciplinary_suspension
+  - disciplinary_hearing
+  - disciplinary_documentation
+  - disciplinary_progressive_policy
+  - disciplinary_representation_right
+  - remote_work_overview
+  - remote_work_days_allowed
+  - remote_work_flexibility
+  - remote_work_equipment
+  - remote_work_apply
+  - remote_work_hybrid_model
+  - remote_work_hours
+  - remote_work_productivity
+  - remote_work_internet_allowance
+  - remote_work_home_office
+  - remote_work_meetings
+  - remote_work_technical_issues
+  - remote_work_location_policy
+  - remote_work_balance
+  - remote_work_tools
+  - remote_work_eligibility
+  - promotion_overview
+  - promotion_cycle
+  - promotion_criteria
+  - promotion_fast_track
+  - promotion_calibration
+  - promotion_preparation
+  - promotion_after_effect
+  - promotion_appeal
+  - career_opportunities
+  - management_career_path
+  - technical_career_path
+  - career_guidance
+  - cross_functional_movement
+  - mentoring_and_workshops
+  - succession_planning
+  - resignation_process
+  - notice_period_policy
+  - exit_formalities
+  - company_property_return
+  - exit_interview_process
+  - final_settlement
+  - documents_after_exit
+  - post_exit_benefits
+  - knowledge_transfer_process
+  - rehire_policy
+  - post_exit_professionalism
+  - confidentiality_overview
+  - nda_and_obligation
+  - sharing_and_classification
+  - confidentiality_breach
+  - document_management
+  - conflict_policy_overview
+  - conflict_disclosure_process
+  - conflict_financial
+  - conflict_personal
+  - conflict_professional_relationships
+  - conflict_resolution_process
+  - wellness_overview
+  - wellness_fitness_facilities
+  - wellness_mental_health_support
+  - wellness_health_checkups
+  - wellness_assistance_program
+  - wellness_counseling_services
+  - wellness_stress_management
+  - wellness_work_life_balance
+  - wellness_yoga_classes
+  - wellness_nutrition_guidance
+  - wellness_challenges_participation
+  - wellness_screenings
+  - wellness_ergonomics_support
+  - wellness_mindfulness_program
+  - wellness_activity_tracking
+  - wellness_incentives
+  - wellness_disease_prevention
+  - compensation_overview
+  - compensation_basic_pay
+  - compensation_variable_pay
+  - compensation_bonus
+  - compensation_allowances
+  - compensation_increments
+  - compensation_performance_incentives
+  - compensation_overtime_payments
+  - compensation_deductions
+  - compensation_advance_salary
+  - compensation_final_settlement
+  - compensation_retention_bonus
+  - overtime_policy_general
+  - overtime_eligibility
+  - overtime_calculation
+  - overtime_claim_process
+  - overtime_approval
+  - overtime_types
+  - overtime_payment_timing
+  - compensatory_off_policy
+  - shift_differential_policy
+  - relocation_policy_general
+  - relocation_expenses_covered
+  - relocation_application_process
+  - housing_and_accommodation
+  - settling_and_transport_support
+  - family_and_dependents_support
+  - international_relocation
+  - travel_policy_general
+  - travel_booking_process
+  - travel_allowances
+  - travel_reimbursements_and_claims
+  - travel_class_guidelines
+  - travel_insurance_and_advance
+  - international_travel_approval
+  - business_personal_combination
+  - local_transportation
+  - recognition_program_overview
+  - recognition_nomination_process
+  - recognition_award_categories
+  - spot_award_and_peer_recognition
+  - employee_of_the_month
+  - chairman_award
+  - recognition_rewards_and_frequency
+  - recognition_culture_promotion
+
+
+entities:
+  - policy_type
+  - benefit_type
+  - leave_type
+  - training_type
+  - product_type
+  - location_name
+  - it_issue
+  - employee_id
+  - date
+  # Additional HR policy entities
+  - harassment_type
+  - grievance_type
+  - disciplinary_issue
+  - promotion_level
+  - career_path
+  - performance_rating
+  - wellness_program
+  - travel_class
+  - recognition_category
+  - compensation_component
+  - conflict_type
+  - confidentiality_level
+
+
+
+slots:
+  policy_type:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: policy_type
+
+  benefit_type:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: benefit_type
+
+  leave_type:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: leave_type
+
+  training_type:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: training_type
+
+  product_type:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: product_type
+
+  location_name:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: location_name
+
+  it_issue:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: it_issue
+
+  employee_id:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: employee_id
+
+  date:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: date
+
+  harassment_type:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: harassment_type
+
+  grievance_type:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: grievance_type
+
+  disciplinary_issue:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: disciplinary_issue
+
+  promotion_level:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: promotion_level
+
+  career_path:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: career_path
+
+  performance_rating:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: performance_rating
+
+  wellness_program:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: wellness_program
+
+  travel_class:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: travel_class
+
+  recognition_category:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: recognition_category
+
+  compensation_component:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: compensation_component
+
+  conflict_type:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: conflict_type
+
+  confidentiality_level:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: confidentiality_level
+
+responses:
+  utter_greet:
+    - text: "Hello! I'm your Tata Steel Employee Support assistant. How can I help you today?"
+    - text: "Hi there! I'm here to assist you with any queries related to Tata Steel policies and services. What do you need help with?"
+    - text: "Welcome to Tata Steel Employee Support! How may I assist you today?"
+    - text: "Greetings from Tata Steel! I'm your virtual assistant. What information are you looking for today?"
+    - text: "Good day! I'm the Tata Steel support bot. How can I make your workday better?"
+
+  utter_goodbye:
+    - text: "Goodbye! Have a great day ahead."
+    - text: "Thank you for using Tata Steel Employee Support. Feel free to reach out if you need anything else."
+    - text: "Take care and stay safe! Feel free to contact me whenever you need assistance."
+    - text: "Farewell! Remember, I'm always here to help with your Tata Steel queries."
+    - text: "Until next time! If you have more questions later, don't hesitate to return."
+
+  utter_hr_policies:
+    - text: "Here's information about our HR policies: {policy_type}. You can find detailed documentation on our employee portal or contact HR department at hr@tatasteel.com for more information."
+    - text: "Regarding {policy_type}, our company policy states that all employees must adhere to the guidelines mentioned in the employee handbook. For more details, please visit the HR section on the intranet."
+    - text: "Our {policy_type} policy is designed to ensure a fair and productive workplace. The complete policy document is available on the HR portal for your reference."
+    - text: "Tata Steel's {policy_type} policy follows industry best practices. You can access the full policy document through your employee dashboard."
+    - text: "For the {policy_type} policy, please note that regular updates are communicated via company-wide emails. The latest version is always accessible on the HR portal."
+
+  utter_safety:
+    - text: "Safety is our top priority at Tata Steel. Here's information about our safety protocols. Remember, always wear appropriate PPE and follow all safety guidelines. For more information, contact the safety department at safety@tatasteel.com."
+    - text: "Our safety protocols require all employees to undergo regular safety training, report any incidents immediately, and always use prescribed safety equipment. Your safety is paramount to us."
+
+  utter_payroll:
+    - text: "Regarding payroll, salaries are processed on the 25th of every month. For specific queries about your salary, please contact payroll@tatasteel.com with your employee ID."
+    - text: "For payroll inquiries, you can access your salary statements through the employee portal. If you have specific questions, please contact the finance department with your employee ID and relevant details."
+
+  utter_safety_protocols:
+    - text: "Our safety protocols include hazard identification, risk assessment, and control measures. We follow ISO 45001 standards."
+
+  utter_ppe_information:
+    - text: "Personal Protective Equipment (PPE) includes helmets, gloves, safety glasses, and high-visibility clothing. Usage depends on your job role."
+
+  utter_report_safety_incident:
+    - text: "To report a safety incident, contact the Safety Officer or use the internal portal under the 'Report an Incident' section."
+
+  utter_safety_training:
+    - text: "Mandatory safety training is provided during onboarding and refreshed annually. You can register via the HR portal."
+
+  utter_emergency_procedures:
+    - text: "In case of emergencies, follow the nearest evacuation route and gather at designated assembly points. Details are on posters around the premises."
+
+  utter_machine_safety:
+    - text: "Follow lockout/tagout procedures, wear appropriate PPE, and never bypass safety guards when using machinery."
+
+  utter_safety_equipment_usage:
+    - text: "Each piece of safety equipment comes with a manual. You will also find usage instructions on posters near storage areas."
+
+  utter_chemical_safety:
+    - text: "Follow MSDS guidelines, wear chemical-resistant gloves, and store chemicals in clearly labeled containers."
+
+  utter_covid_safety:
+    - text: "Mask mandates, sanitization stations, and social distancing protocols are in place to ensure COVID safety."
+
+  utter_accident_prevention:
+    - text: "Maintain clean workspaces, report hazards immediately, and adhere to safety signage and rules to prevent accidents."
+
+  utter_safety_certifications:
+    - text: "We hold certifications like ISO 45001 and conduct regular audits to maintain compliance."
+
+  utter_safety_compliance:
+    - text: "All employees must comply with safety regulations. Non-compliance may lead to disciplinary actions."
+
+  utter_safety_audits:
+    - text: "Safety audits are conducted quarterly to identify risks and ensure adherence to safety standards."
+
+  utter_safety_first_policy:
+    - text: "Our 'Safety First' policy prioritizes employee well-being and mandates that no task is so urgent that it can't be done safely."
+
+  utter_general_workplace_safety:
+    - text: "To stay safe at work, always be aware of your surroundings, follow procedures, and wear PPE when required."
+
+  utter_salary_date:
+    - text: "Salaries are typically credited on the last working day of each month."
+
+  utter_payslip_query:
+    - text: "For any queries regarding your payslip, please contact payroll@tatasteel.com or raise a ticket in the HR portal."
+
+  utter_access_salary_statement:
+    - text: "You can download your salary statements from the Employee Self-Service (ESS) portal under 'Payslip'."
+
+  utter_payroll_process:
+    - text: "The payroll process involves timesheet validation, bonus adjustments, tax deductions, and salary crediting as per schedule."
+
+  utter_salary_incorrect:
+    - text: "If your salary amount is incorrect, please raise a payroll query through the HR portal for prompt resolution."
+
+  utter_bonus_calculation:
+    - text: "Bonuses are based on performance appraisals, company profits, and your role level. Details are shared during appraisal cycles."
+
+  utter_tax_deductions:
+    - text: "Tax deductions include TDS as per your declared investments and income slab. You can view details in your payslip."
+
+  utter_update_bank_details:
+    - text: "To update your bank details, log in to the ESS portal and update under 'Bank Information' section."
+
+  utter_salary_structure:
+    - text: "Your salary includes Basic Pay, HRA, allowances, PF contributions, and any applicable variable components."
+
+  utter_increment_date:
+    - text: "Increments are usually given during the annual appraisal cycle around April each year."
+
+  utter_raise_payroll_query:
+    - text: "You can raise payroll-related queries through the HR helpdesk portal under the 'Payroll' category."
+
+  utter_salary_not_received:
+    - text: "If you haven't received your salary, please check your bank details and raise an urgent query via the ESS portal."
+
+  utter_pf_deductions:
+    - text: "Provident Fund (PF) deductions are 12% of your Basic Pay and are matched by the employer."
+
+  utter_salary_history:
+    - text: "Your salary history and payslips are available in the ESS portal under the 'Salary Documents' tab."
+
+  utter_reimbursement_process:
+    - text: "Reimbursement claims can be filed via the Finance Portal. Submit receipts and complete the approval workflow."
+
+  utter_overtime_payment:
+    - text: "Overtime pay is calculated at 1.5x your hourly rate and requires prior approval from your manager."
+
+  utter_variable_pay:
+    - text: "Variable pay depends on your performance rating and business unit profitability. It is disbursed quarterly or annually."
+
+  utter_general_salary_info:
+    - text: "You can view your salary structure, deductions, and monthly breakdown in the ESS portal."
+
+
+  utter_benefits:
+    - text: "Tata Steel offers comprehensive benefits including {benefit_type}. For detailed information about your benefits package, please visit the benefits section on our employee portal or contact hr.benefits@tatasteel.com."
+    - text: "As a Tata Steel employee, you are entitled to various benefits including health insurance, retirement plans, and wellness programs. For specific information about {benefit_type}, please check the benefits section on our intranet."
+    - text: "The {benefit_type} program at Tata Steel is designed to support your well-being. Enrollment details and coverage information are available on the benefits portal."
+    - text: "Our {benefit_type} benefits are reviewed annually to ensure they meet employee needs. The current plan details are available in the HR handbook and benefits portal."
+    - text: "Regarding {benefit_type}, all permanent employees are eligible after completing the probation period. You can find the enrollment form on the benefits section of our portal."
+
+  utter_leave_application:
+    - text: "To apply for {leave_type} leave, please login to the employee portal, navigate to the 'Leave Management' section, and submit your request. Your manager will be notified automatically for approval."
+    - text: "For {leave_type} leave, you need to apply through the employee portal at least 3 days in advance (except for emergencies). You can check your leave balance in the 'My Profile' section."
+    - text: "The {leave_type} leave process requires manager approval. Once submitted through the portal, you'll receive status updates via email."
+    - text: "When applying for {leave_type} leave, please ensure you've completed any pending handovers. The system will automatically calculate your available leave balance."
+    - text: "For {leave_type} leave requests, the approval hierarchy follows your department's reporting structure. You can track the status of your application in the portal."
+
+  utter_training:
+    - text: "Tata Steel offers various {training_type} training programs for skill development. You can browse and register for available programs through the Learning Management System on our intranet."
+    - text: "For {training_type} training, please check the training calendar on our learning portal. You'll need your manager's approval before enrolling. For more information, contact training@tatasteel.com."
+    - text: "Our {training_type} training sessions are scheduled quarterly. Registration opens one month before the session date and closes one week prior."
+    - text: "The {training_type} training includes both online modules and practical sessions. Completion certificates are issued after passing the assessment."
+    - text: "Tata Steel's {training_type} training is designed by industry experts. After completion, you'll receive credits toward your professional development goals."
+
+  utter_company_info:
+    - text: "Tata Steel, established in 1907, is one of the world's most geographically diversified steel producers. We have operations in 26 countries and commercial presence in over 50 countries. Our vision is to be the global steel industry benchmark for value creation and corporate citizenship."
+    - text: "Tata Steel is headquartered in Mumbai, India, with major production facilities in Jamshedpur, Kalinganagar, and several international locations. We are committed to sustainability and innovation in the steel industry."
+    - text: "As a flagship company of the Tata Group, Tata Steel is India's first integrated steel plant and Asia's first private sector steel company. Our core values include integrity, excellence, unity, responsibility, and pioneering."
+    - text: "Tata Steel is among the top global steel companies with an annual crude steel capacity of 34 million tonnes. We are recognized for sustainable business practices and community initiatives."
+    - text: "With over a century of experience, Tata Steel continues to be at the forefront of the steel industry, investing in cutting-edge technology and sustainable practices to shape the future of steel production."
+
+  utter_products:
+    - text: "Tata Steel produces a wide range of steel products including flat products (hot rolled, cold rolled, coated), long products (rebars, wire rods), and various value-added products for construction, automotive, and other industries."
+    - text: "Our product portfolio includes {product_type} and various other steel products designed for different applications. For detailed specifications, please visit our product catalog on the website or contact product.info@tatasteel.com."
+    - text: "Tata Steel offers specialized {product_type} products tailored for specific industry needs, from construction to automotive applications. Each product undergoes rigorous quality testing."
+    - text: "Our innovative range includes high-performance {product_type} designed for demanding applications. All products meet international quality standards and certifications."
+    - text: "From basic steel products to advanced {product_type} solutions, our catalog covers the complete spectrum of steel applications. Custom specifications are available on request."
+
+  utter_product_info:
+    - text: "Our {product_type} meets international quality standards and is certified by relevant authorities. For detailed technical specifications, please refer to our product handbook or contact our technical team at technical.support@tatasteel.com."
+    - text: "The {product_type} specifications include details about dimensions, tensile strength, chemical composition, and other technical parameters. You can find comprehensive information in our product catalog."
+    - text: "The {product_type} is manufactured using state-of-the-art technology to ensure consistent quality and performance. Technical data sheets are available on request."
+    - text: "Our {product_type} undergoes comprehensive testing for mechanical properties, surface quality, and dimensional accuracy. The detailed specification sheet is available on our product portal."
+    - text: "The {product_type} from Tata Steel is known for its superior quality and reliability. For application-specific guidance, our technical experts are available for consultation."
+
+  utter_location:
+    - text: "Tata Steel has operations in {location_name} and many other locations globally. Our major facilities in India are in Jamshedpur, Kalinganagar, and Gamharia. For specific address details, please check our website or contact info@tatasteel.com."
+    - text: "Our {location_name} facility is one of our key operational units. For directions or specific information about this location, please contact our admin department."
+    - text: "The {location_name} plant is equipped with modern facilities and follows strict environmental guidelines. Visitor requests need to be submitted 48 hours in advance."
+    - text: "At our {location_name} location, we employ over 5,000 people across various divisions. The facility operates 24/7 with three shifts."
+    - text: "The {location_name} site houses both production facilities and administrative offices. All visitors must report to the security office for necessary clearances."
+
+  utter_password_reset:
+    - text: "To reset your password, please visit the employee portal login page and click on 'Forgot Password'. Follow the instructions to create a new password. For assistance, contact IT support at it.support@tatasteel.com or call our helpdesk at 1800-XXX-XXXX."
+    - text: "For password reset, go to the login page, click on 'Forgot Password', and follow the verification process. If you face any issues, please contact our IT helpdesk."
+    - text: "Password reset requires identity verification through your registered email or mobile number. After verification, you'll receive a link to create a new password."
+    - text: "If you're unable to reset your password online, please visit the IT helpdesk with your employee ID card for in-person assistance."
+    - text: "Remember, your new password must be at least 8 characters long with a mix of letters, numbers, and special characters. It cannot be the same as your last three passwords."
+
+  utter_work_schedule:
+    - text: "Standard working hours at Tata Steel are 9 AM to 5 PM, Monday through Friday. Shift timings may vary based on your department and role. Please check with your supervisor for your specific schedule."
+    - text: "Working hours depend on your department and shift allocation. You can check your roster in the employee portal under 'My Schedule'. For changes or queries, please speak with your supervisor."
+    - text: "The work schedule follows a three-shift system for operational departments. Administrative offices typically follow the standard 9-to-5 schedule with flexible timing options."
+    - text: "Your specific work schedule, including shift rotations and weekend duties, is available in the employee portal. Schedule change requests require at least one week's notice."
+    - text: "Tata Steel operates 24/7 in production areas with rotating shifts. Support functions typically follow business hours with some weekend coverage as needed."
+
+  utter_it_support:
+    - text: "For IT support regarding {it_issue}, please raise a ticket through the IT Service Desk portal or contact our helpdesk at 1800-XXX-XXXX. Please keep your employee ID ready for faster assistance."
+    - text: "To resolve your {it_issue}, please contact our IT support team through the helpdesk portal or call our support line. For immediate assistance with critical issues, please mention 'Urgent' in your ticket."
+    - text: "IT support for {it_issue} is available 24/7. For urgent matters impacting operations, call the emergency IT support line at extension 5555."
+    - text: "When reporting the {it_issue}, please include your system details, error messages, and steps to reproduce the problem for faster resolution."
+    - text: "Our IT team prioritizes tickets based on impact and urgency. For {it_issue}, the typical resolution time is 24-48 hours for standard issues and 2-4 hours for critical issues."
+
+  # New HR Policy specific responses
+  utter_general_code_of_conduct:
+    - text: "The Tata Steel Code of Conduct outlines expected ethical and professional behavior from all employees, ensuring integrity and respect in the workplace."
+
+  utter_code_of_conduct_location:
+    - text: "You can find the full Code of Conduct document on the HR portal under 'Policies and Procedures'. A printed copy is also available with your department HR."
+
+  utter_ethical_guidelines:
+    - text: "Our ethical guidelines are based on integrity, respect, fairness, transparency, and compliance with laws and company values."
+
+  utter_employee_behavior:
+    - text: "Employees are expected to maintain professionalism, adhere to workplace etiquette, respect colleagues, and represent Tata Steel's values both inside and outside the workplace."
+
+  utter_violations_of_conduct:
+    - text: "Violations of the code include harassment, dishonesty, discrimination, and conflicts of interest. Such breaches must be reported to HR or through the Ethics Helpline and may lead to disciplinary action."
+
+
+  utter_overview_performance_management:
+    - text: "Performance management at Tata Steel is a continuous process involving planning, monitoring, and reviewing employee performance to support growth and organizational goals."
+
+  utter_appraisal_process:
+    - text: "The appraisal process typically includes self-assessment, manager evaluation, calibration, and feedback discussions. It's conducted annually, with mid-year reviews as checkpoints."
+
+  utter_rating_criteria:
+    - text: "Ratings are based on key performance indicators, behavioral competencies, and goal achievement. Exceptional ratings require consistent high impact, innovation, and leadership."
+
+  utter_disagree_with_rating:
+    - text: "If you disagree with your rating, you can discuss it with your manager or HR. Constructive feedback is encouraged, and there's a formal mechanism to raise concerns."
+
+  utter_performance_goal_setting:
+    - text: "Performance goals should be SMART (Specific, Measurable, Achievable, Relevant, Time-bound). Goal-setting discussions happen at the beginning of the cycle and during reviews."
+
+  utter_performance_improvement_plan:
+    - text: "A Performance Improvement Plan (PIP) is a structured plan designed to help underperforming employees improve. It includes clear goals, support mechanisms, and regular check-ins."
+
+  utter_team_feedback:
+    - text: "Giving feedback involves being clear, constructive, and respectful. Use the SBI (Situation-Behavior-Impact) model and focus on both strengths and areas for improvement."
+
+  utter_performance_metrics:
+    - text: "Performance metrics include individual KPIs, project delivery, leadership qualities, innovation, and teamwork. These are aligned with organizational objectives."
+
+  utter_hiring_process_overview:
+    - text: "Our hiring process involves application screening, assessments, interviews, and final selection. It’s designed to ensure we find the best fit for both role and culture."
+
+  utter_job_application:
+    - text: "To apply, visit the Tata Steel careers portal or internal job board if you're already an employee. Browse openings, submit your resume, and track your application."
+
+  utter_interview_process:
+    - text: "The interview process typically includes multiple rounds—technical, behavioral, and managerial. Some roles may include assessments or case studies. Prepare by reviewing role requirements."
+
+  utter_recruitment_timeline:
+    - text: "The recruitment process usually takes 2–4 weeks, depending on the role. You can check your application status via email or the career portal."
+
+  utter_referral_program:
+    - text: "Yes, we have an employee referral program. Referrals can be submitted through the internal HRMS or referral portal with candidate details."
+
+  utter_onboarding_process:
+    - text: "After selection, you’ll undergo onboarding that covers documentation, induction, and training. The probation period typically lasts 3–6 months based on role."
+
+  utter_candidate_expectations:
+    - text: "We look for candidates with strong technical and soft skills, alignment with our core values, adaptability, and a continuous learning mindset."
+
+  utter_campus_recruitment:
+    - text: "Tata Steel regularly visits premier campuses for recruitment. The process includes pre-placement talks, tests, and interviews for shortlisted students."
+
+  utter_background_checks:
+    - text: "Background verification includes checks on education, past employment, criminal record, and references. It's conducted by authorized third-party agencies."
+
+  utter_onboarding_overview:
+    - text: "Our onboarding process includes documentation, orientation sessions, training, and system access setup to help you smoothly transition into your role."
+
+  utter_first_day_experience:
+    - text: "On your first day, you'll meet your team, complete joining formalities, receive your ID and laptop, and attend an introduction session with HR."
+
+  utter_orientation_programs:
+    - text: "We offer orientation sessions, a welcome kit, and access to an employee handbook that covers policies, culture, and work tools."
+
+  utter_onboarding_duration:
+    - text: "The onboarding typically lasts for 2–4 weeks. The probationary period ranges from 3 to 6 months based on your role."
+
+  utter_onboarding_training:
+    - text: "New employees undergo systems training and functional onboarding to understand tools, workflows, and expectations."
+
+  utter_buddy_system:
+    - text: "Yes, we assign a buddy from your team to help you navigate the organization and settle in during the first few weeks."
+
+  utter_onboarding_documentation:
+    - text: "Required documents include ID proof, address proof, educational certificates, PAN card, and previous employment documents."
+
+  utter_first_week_expectations:
+    - text: "In the first week, expect team introductions, system access setup, training sessions, and a brief on organizational policies."
+
+  utter_tech_setup:
+    - text: "Your accounts (email, HRMS, intranet) are set up on Day 1. IT will assist with building access and device configuration."
+
+  utter_onboarding_benefits:
+    - text: "Employee benefits typically begin from the first month of employment, including insurance and leave eligibility."
+
+  utter_onboarding_support_contact:
+    - text: "If you have questions during onboarding, reach out to the HR onboarding team or your assigned buddy for support."
+
+  utter_harassment_policy_overview:
+    - text: "Our harassment policy, including the POSH framework, ensures a safe, respectful work environment with zero tolerance for any form of harassment."
+
+  utter_harassment_reporting:
+    - text: "Employees can report harassment to the Internal Complaints Committee. Confidential channels are available for all types of complaints, including sexual and racial harassment."
+
+  utter_harassment_types:
+    - text: "Harassment may include verbal abuse, bullying, racial or sexual comments, or online misconduct. Each type is taken seriously under our policy."
+
+  utter_harassment_investigation:
+    - text: "All harassment complaints are promptly investigated by a qualified committee. Strict actions are taken based on findings, including warnings or termination."
+
+  utter_harassment_protection:
+    - text: "We provide complete confidentiality and support to victims, including access to counseling and protection from retaliation."
+
+  utter_harassment_training:
+    - text: "All employees must attend mandatory harassment prevention training, which includes POSH, workplace conduct, and bystander intervention strategies."
+
+  utter_diversity_overview:
+    - text: "Tata Steel is committed to building a diverse and inclusive workplace through policies that support equal opportunity, respect, and representation for all."
+
+  utter_diversity_initiatives:
+    - text: "We offer multiple diversity initiatives, including awareness workshops, leadership development for underrepresented groups, and inclusivity training programs."
+
+  utter_inclusion_practices:
+    - text: "We promote inclusion by fostering a culture of respect, implementing non-discrimination policies, and ensuring fair treatment across all roles."
+
+  utter_diversity_metrics:
+    - text: "Our diversity goals include balanced gender ratios, leadership representation, and transparent measurement of diversity progress through annual reports."
+
+  utter_support_for_diverse_groups:
+    - text: "We support employees through resource groups, workplace accommodations, and initiatives for differently-abled employees to thrive in their roles."
+
+  utter_discrimination_reporting:
+    - text: "To report discrimination, you may contact the Ethics Helpline or the Diversity & Inclusion Officer. All reports are treated confidentially and investigated thoroughly."
+
+  utter_grievance_filing_process:
+    - text: "To file a grievance, submit your concern through the HR portal or contact your HR representative. The process is formal, documented, and aimed at fair resolution."
+
+  utter_grievance_types_salary:
+    - text: "For salary-related grievances, contact Payroll Support or raise a ticket through the grievance portal. Your concern will be addressed within the set SLA."
+
+  utter_grievance_types_workplace_issues:
+    - text: "Workplace grievances can be submitted anonymously or directly to the HR department. A formal review will follow with appropriate steps."
+
+  utter_grievance_types_manager:
+    - text: "Manager-related grievances are reviewed by senior HR personnel or an impartial panel to ensure a fair and unbiased investigation."
+
+  utter_grievance_types_discrimination:
+    - text: "Discrimination complaints are handled with strict confidentiality by the Internal Complaints Committee, as per company and legal guidelines."
+
+  utter_grievance_types_working_conditions:
+    - text: "Concerns related to working conditions should be reported to the Facilities team or HR. They will conduct a workplace inspection if required."
+
+  utter_grievance_types_peer_conflict:
+    - text: "Peer conflict issues can be resolved informally through mediation or formally by filing a grievance with your HR partner."
+
+  utter_grievance_timeline:
+    - text: "Once a grievance is submitted, you can expect an initial response within 3 working days and resolution within 2–4 weeks depending on the case."
+
+  utter_grievance_confidentiality:
+    - text: "Yes, grievances can be submitted anonymously. Confidentiality is maintained throughout the process unless disclosure is legally required."
+
+  utter_grievance_escalation:
+    - text: "If your grievance remains unresolved, you may escalate it to the Grievance Redressal Committee or use the appeal mechanism through HR."
+
+  utter_grievance_committee:
+    - text: "The Grievance Redressal Committee consists of trained HR and legal members who ensure fair and unbiased review of complex grievances."
+
+  utter_grievance_whistleblower:
+    - text: "The Whistleblower Policy allows employees to report misconduct or unethical behavior anonymously and without fear of retaliation."
+
+  utter_disciplinary_overview:
+    - text: "Tata Steel follows a structured disciplinary process to ensure fairness and accountability. It includes investigation, documentation, and corrective action as needed."
+
+  utter_disciplinary_attendance_violation:
+    - text: "Attendance violations are typically addressed with verbal or written warnings. Repeated offenses may lead to further disciplinary action."
+
+  utter_disciplinary_misconduct:
+    - text: "Misconduct cases are investigated by HR or Ethics Committee and can result in warnings, suspension, or termination depending on severity."
+
+  utter_disciplinary_gross_misconduct:
+    - text: "Gross misconduct includes theft, violence, or serious breaches of policy. It may lead to immediate termination after investigation."
+
+  utter_disciplinary_performance_warning:
+    - text: "Performance warnings are issued when an employee fails to meet expectations. A Performance Improvement Plan (PIP) may follow."
+
+  utter_disciplinary_integrity_violation:
+    - text: "Violations of integrity, such as falsifying data or accepting bribes, are treated as serious offenses with strict consequences."
+
+  utter_disciplinary_insubordination:
+    - text: "Insubordination, like refusing to follow lawful instructions, is addressed based on severity and may result in warnings or other action."
+
+  utter_disciplinary_verbal_warning:
+    - text: "A verbal warning is an informal disciplinary step documented by the manager. It serves as a first-level alert to correct behavior."
+
+  utter_disciplinary_warning_policy:
+    - text: "Generally, repeated violations escalate from verbal to written warnings, and ultimately to termination. Warnings may stay on record for 12 months."
+
+  utter_disciplinary_appeal:
+    - text: "Employees can appeal disciplinary decisions by submitting a request to HR or the Disciplinary Appeals Committee within 7 working days."
+
+  utter_disciplinary_suspension:
+    - text: "Suspension is used during investigations or as a disciplinary penalty. It may be paid or unpaid based on the case."
+
+  utter_disciplinary_hearing:
+    - text: "Disciplinary hearings provide employees an opportunity to present their side. A panel reviews evidence before deciding the outcome."
+
+  utter_disciplinary_documentation:
+    - text: "All disciplinary steps, including warnings and hearings, are documented and stored securely for legal and HR reference."
+
+  utter_disciplinary_progressive_policy:
+    - text: "Our progressive discipline policy ensures fairness by escalating actions — starting with coaching, then warnings, and further action if needed."
+
+  utter_disciplinary_representation_right:
+    - text: "Employees have the right to be accompanied by a colleague or representative during disciplinary meetings for support and transparency."
+
+  utter_remote_work_overview:
+    - text: "Tata Steel’s remote work policy supports flexibility through hybrid and telecommuting models based on job roles and team needs."
+
+  utter_remote_work_days_allowed:
+    - text: "Employees can typically work remotely up to 2–3 days a week, depending on department policies and managerial approval."
+
+  utter_remote_work_flexibility:
+    - text: "Flexible working hours are encouraged to help employees balance productivity and personal needs while working remotely."
+
+  utter_remote_work_equipment:
+    - text: "Standard equipment like laptops and basic peripherals are provided. Additional tools can be requested based on role requirements."
+
+  utter_remote_work_apply:
+    - text: "To apply for work from home, submit a request via the HRMS portal and obtain managerial approval."
+
+  utter_remote_work_hybrid_model:
+    - text: "The hybrid work model allows a mix of on-site and remote work, structured around team collaboration schedules."
+
+  utter_remote_work_hours:
+    - text: "Core working hours for remote employees are usually 10 AM to 4 PM, ensuring availability during team meetings and critical tasks."
+
+  utter_remote_work_productivity:
+    - text: "Productivity is monitored through deliverables, regular check-ins, and performance metrics, not active hours."
+
+  utter_remote_work_internet_allowance:
+    - text: "Employees may be eligible for a monthly internet reimbursement. Submit bills through the reimbursement portal for approval."
+
+  utter_remote_work_home_office:
+    - text: "Ensure a secure, quiet, and ergonomic space. Use company-provided VPN and approved software for data protection."
+
+  utter_remote_work_meetings:
+    - text: "Maintain professional attire, be punctual, use appropriate backgrounds, and mute when not speaking during virtual meetings."
+
+  utter_remote_work_technical_issues:
+    - text: "Report issues via the IT support portal or contact the remote helpdesk for prompt assistance."
+
+  utter_remote_work_location_policy:
+    - text: "Remote work must be conducted from approved locations. Cross-border remote work requires special permissions due to compliance."
+
+  utter_remote_work_balance:
+    - text: "To maintain work-life balance, set clear work hours, take breaks, and avoid overtime unless necessary."
+
+  utter_remote_work_tools:
+    - text: "We use Microsoft Teams, Zoom, and Tata Steel’s intranet tools for collaboration and communication."
+
+  utter_remote_work_eligibility:
+    - text: "Eligibility for remote work depends on job nature, performance, and manager discretion. Check your team’s WFH guidelines."
+
+  utter_promotion_overview:
+    - text: "Promotions at Tata Steel are based on a combination of performance, skill development, experience, and organizational requirements."
+
+  utter_promotion_cycle:
+    - text: "Promotions are typically reviewed annually during the performance appraisal cycle, but timelines may vary by function."
+
+  utter_promotion_criteria:
+    - text: "Promotion criteria include consistent high performance, leadership potential, skillset alignment, and feedback from calibration panels."
+
+  utter_promotion_fast_track:
+    - text: "Fast-track promotions may be offered to high-potential employees under specific leadership or development programs."
+
+  utter_promotion_calibration:
+    - text: "Promotion calibration is the process where cross-functional panels review and validate promotion recommendations to ensure fairness."
+
+  utter_promotion_preparation:
+    - text: "To prepare for promotion, focus on achieving performance goals, upskilling, taking initiatives, and discussing your career path with your manager."
+
+  utter_promotion_after_effect:
+    - text: "After a promotion, employees receive updated responsibilities, revised compensation, and may be required to complete role-specific training."
+
+  utter_promotion_appeal:
+    - text: "Employees who disagree with promotion outcomes can request feedback or file an appeal through the HRBP or grievance redressal process."
+  utter_career_opportunities:
+    - text: "Tata Steel offers multiple career development opportunities through training programs, upskilling platforms, and individual development plans. You can explore these via the MyHR portal or discuss with your HRBP."
+
+  utter_management_career_path:
+    - text: "The management track includes structured leadership programs, rotational assignments, and leadership development centers. Speak to your manager or HR for nomination procedures."
+
+  utter_technical_career_path:
+    - text: "The technical track provides progression as a subject matter expert through specialist ladders. It focuses on depth of expertise rather than people management."
+
+  utter_career_guidance:
+    - text: "You can access career counseling sessions and career development resources via the Learning & Development portal. Setting clear goals with your manager is also encouraged."
+
+  utter_cross_functional_movement:
+    - text: "Job rotation and internal mobility are supported. You can explore open roles on the internal job board and apply through the internal mobility process."
+
+  utter_mentoring_and_workshops:
+    - text: "Tata Steel runs mentoring programs and frequent career workshops. You can register through L&D platforms or get in touch with the L&D coordinator."
+
+  utter_succession_planning:
+    - text: "Succession planning is conducted annually for key roles. It involves talent identification, readiness mapping, and focused development."
+
+  utter_resignation_process:
+    - text: "To resign from Tata Steel, submit your resignation via the internal HRMS portal and inform your reporting manager. An HR representative will guide you through the formalities."
+
+  utter_notice_period_policy:
+    - text: "The standard notice period is 1 to 3 months, depending on your grade. You may request early release with managerial approval."
+
+  utter_exit_formalities:
+    - text: "Exit formalities include returning company assets, completing clearances, attending exit interviews, and knowledge transfer."
+
+  utter_company_property_return:
+    - text: "All company-provided assets like laptops, ID cards, and phones must be returned before your last working day. Clearance forms will be provided."
+
+  utter_exit_interview_process:
+    - text: "Exit interviews are conducted to gather feedback. They're usually scheduled in your last week and handled by HR confidentially."
+
+  utter_final_settlement:
+    - text: "Final settlement includes unpaid salary, leave encashment, bonuses, and deductions. It is processed within 45 days of exit."
+
+  utter_documents_after_exit:
+    - text: "Your experience and relieving letters are shared within 7–10 working days after your final working day, subject to clearance completion."
+
+  utter_post_exit_benefits:
+    - text: "Some benefits like gratuity are processed post-exit. Unvested stock options, if applicable, lapse unless otherwise stated in your ESOP plan."
+
+  utter_knowledge_transfer_process:
+    - text: "Before exit, ensure a thorough knowledge handover to the team or replacement, including SOPs, documentation, and pending tasks."
+
+  utter_rehire_policy:
+    - text: "Tata Steel has a rehire policy for eligible former employees with a good performance and exit record. You can reapply through the careers portal."
+
+  utter_post_exit_professionalism:
+    - text: "Maintain a professional network by staying connected on LinkedIn and attending alumni events if applicable. Hand over your responsibilities smoothly."
+
+  utter_confidentiality_overview:
+    - text: "Tata Steel's confidentiality policy ensures that all sensitive and proprietary information is protected. Employees are expected to treat all internal documents, business plans, financial data, and customer/vendor information as confidential."
+
+  utter_nda_and_obligation:
+    - text: "All employees must sign a Non-Disclosure Agreement (NDA) that outlines responsibilities around data confidentiality. These obligations continue even after leaving the company to ensure protection of company interests."
+
+  utter_sharing_and_classification:
+    - text: "Only authorized personnel may share internal or confidential documents. Documents must be clearly marked based on classification levels such as 'Internal Use', 'Confidential', or 'Top Secret'. Please use secure platforms for sharing."
+
+  utter_confidentiality_breach:
+    - text: "In the event of a confidentiality breach, it should be reported immediately to the Information Security team or your manager. Disciplinary actions may be taken depending on the severity."
+
+  utter_document_management:
+    - text: "Document retention and disposal must follow the Tata Steel data security guidelines. Confidential materials should be shredded or disposed of through approved secure channels. Use only authorized tools for secure communication."
+
+  utter_conflict_policy_overview:
+    - text: "Our conflict of interest policy outlines expectations around transparency and ethical behavior. It includes guidelines for outside employment, business relationships, and board memberships."
+
+  utter_conflict_disclosure_process:
+    - text: "To disclose a conflict of interest, fill out the disclosure form on the HR portal. Disclosures should be updated annually or whenever a new situation arises."
+
+  utter_conflict_financial:
+    - text: "Financial conflicts include investments or transactions that may affect your objectivity. Political affiliations or financial stakes in related companies should be disclosed."
+
+  utter_conflict_personal:
+    - text: "Personal conflicts involve family members or close relationships that may impact your decisions at work. These should be disclosed to HR."
+
+  utter_conflict_professional_relationships:
+    - text: "Professional conflicts include vendor relationships, employment offers from competitors, or participation in external boards. Please consult the policy and declare them to your manager."
+
+  utter_conflict_resolution_process:
+    - text: "When a conflict arises, the recusal process involves removing yourself from decision-making duties. Gift acceptance must comply with company thresholds and reporting requirements."
+
+
+  utter_wellness_overview:
+    - text: "Tata Steel offers a wide range of employee wellness programs including physical, mental, and preventive care initiatives to support your well-being."
+
+  utter_wellness_fitness_facilities:
+    - text: "Fitness centers with gym equipment and training programs are available at key locations. Check the intranet for details."
+
+  utter_wellness_mental_health_support:
+    - text: "Our mental health initiatives include professional counseling, workshops, and access to mental wellness apps."
+
+  utter_wellness_health_checkups:
+    - text: "Annual health checkups are provided free of charge for eligible employees. Appointments can be booked through the wellness portal."
+
+  utter_wellness_assistance_program:
+    - text: "The Employee Assistance Program (EAP) offers confidential support for personal or professional concerns including stress, relationships, and anxiety."
+
+  utter_wellness_counseling_services:
+    - text: "You can access free counseling through our EAP providers. Sessions can be booked online or by contacting HR."
+
+  utter_wellness_stress_management:
+    - text: "Workshops, webinars, and mindfulness apps are available to help manage workplace stress."
+
+  utter_wellness_work_life_balance:
+    - text: "Flexible schedules, hybrid work, and wellbeing days are part of our work-life balance strategy."
+
+  utter_wellness_yoga_classes:
+    - text: "Yoga classes are conducted both in-person and online. You can register through the wellness app."
+
+  utter_wellness_nutrition_guidance:
+    - text: "Nutritional advice and diet planning sessions are offered by certified dietitians on select days."
+
+  utter_wellness_challenges_participation:
+    - text: "Participate in wellness challenges via our internal portal to earn points, incentives, and recognition."
+
+  utter_wellness_screenings:
+    - text: "Regular screenings for blood pressure, diabetes, and other health markers are organized at health camps."
+
+  utter_wellness_ergonomics_support:
+    - text: "We offer ergonomic assessments and equipment support for both on-site and remote workstations."
+
+  utter_wellness_mindfulness_program:
+    - text: "Mindfulness sessions are conducted weekly, and recordings are available on the wellness dashboard."
+
+  utter_wellness_activity_tracking:
+    - text: "Track your wellness activities using our integrated mobile app or Fitbit-compatible devices."
+
+  utter_wellness_incentives:
+    - text: "Employees who actively participate in wellness initiatives may receive gift vouchers and recognition."
+
+  utter_wellness_disease_prevention:
+    - text: "Preventive programs include vaccinations, lifestyle education, and chronic illness management plans."
+
+
+  utter_compensation_overview:
+    - text: "Your salary is composed of multiple components like basic pay, allowances, bonuses, and benefits. Would you like to know more about a specific one?"
+
+  utter_compensation_basic_pay:
+    - text: "Basic pay is the fixed component of your salary and forms the basis for calculating other benefits like HRA and provident fund."
+
+  utter_compensation_variable_pay:
+    - text: "Variable pay is performance-linked and may vary based on individual, team, or company performance."
+
+  utter_compensation_bonus:
+    - text: "Bonuses are typically awarded annually and are based on performance, company profits, and bonus eligibility."
+
+  utter_compensation_allowances:
+    - text: "Your CTC includes allowances like HRA, meal allowance, travel allowance, and special allowances, depending on your role and location."
+
+  utter_compensation_increments:
+    - text: "Increments are usually reviewed annually based on performance appraisals and company policy."
+
+  utter_compensation_performance_incentives:
+    - text: "Performance incentives reward employees for meeting or exceeding targets and KPIs. They're usually paid quarterly or annually."
+
+  utter_compensation_overtime_payments:
+    - text: "Overtime payments are calculated based on extra hours worked beyond your scheduled time, usually at a higher pay rate."
+
+  utter_compensation_deductions:
+    - text: "Deductions may include tax, provident fund, professional tax, and other statutory or policy-based deductions."
+
+  utter_compensation_advance_salary:
+    - text: "You can request an advance on your salary under specific conditions. Please contact HR or use the ESS portal to apply."
+
+  utter_compensation_final_settlement:
+    - text: "Final settlement includes unpaid salary, encashed leaves, and deductions. It is usually processed within 30–45 days after your exit."
+
+  utter_compensation_retention_bonus:
+    - text: "Retention bonuses are offered to retain key talent and are paid after fulfilling the specified tenure or milestone."
+
+  utter_overtime_policy_general:
+    - text: "Our overtime policy outlines eligibility, calculation, approval, and compensation norms for additional work hours."
+
+  utter_overtime_eligibility:
+    - text: "Overtime eligibility is typically based on your employment category. Please check with HR or refer to the policy document."
+
+  utter_overtime_calculation:
+    - text: "Overtime is usually calculated at 1.5x or 2x of your regular hourly rate, depending on the day and situation."
+
+  utter_overtime_claim_process:
+    - text: "To claim overtime, log your hours in the time tracking system and get it approved by your reporting manager."
+
+  utter_overtime_approval:
+    - text: "Overtime must be pre-approved by your manager and is subject to business needs."
+
+  utter_registration_policy:
+    - text: |
+        Tata Steel requires users to register an account to access certain features or services on its platforms. You are responsible for maintaining the confidentiality of your account and password. Please ensure all information provided during registration is accurate and up to date. For vendor registration, visit the Tata Steel Vendor Portal and complete the required forms and documentation as per company policy. If you suspect any unauthorized account activity, notify Tata Steel immediately. For more details, refer to Tata Steel’s official registration and account policies on the company website.
+
+  utter_overtime_types:
+    - text: "Weekend, holiday, and emergency overtime have specific rules and higher compensation rates. Check the detailed policy for each."
+
+  utter_overtime_payment_timing:
+    - text: "Overtime compensation is generally paid in the following payroll cycle after approval and documentation."
+
+  utter_compensatory_off_policy:
+    - text: "Employees may opt for compensatory time off in lieu of overtime. This must be recorded and approved by your supervisor."
+
+  utter_shift_differential_policy:
+    - text: "Shift differential refers to additional pay for working evening, night, or weekend shifts. It varies by department."
+
+  utter_relocation_policy_general:
+    - text: "Our relocation policy supports employees moving for business needs, covering allowances, accommodation, and transition support."
+
+  utter_relocation_expenses_covered:
+    - text: "Covered expenses typically include transportation, lodging, packing and moving, and may be subject to tax norms."
+
+  utter_relocation_application_process:
+    - text: "You can apply for relocation through the internal HR portal after manager recommendation and business case review."
+
+  utter_housing_and_accommodation:
+    - text: "We offer temporary housing, housing allowance, and support in finding accommodation for a fixed transition period."
+
+  utter_settling_and_transport_support:
+    - text: "Settling-in allowance and transport of household goods are part of standard relocation support. Location allowance may apply based on assignment."
+
+  utter_family_and_dependents_support:
+    - text: "We provide school search assistance and relocation support for eligible family members during the move."
+
+  utter_international_relocation:
+    - text: "International relocations include visa, housing, and taxation support. Please check country-specific policies with HR."
+  utter_travel_policy_general:
+    - text: "Our business travel policy outlines guidelines for official trips, expenses, approvals, and safety protocols."
+
+  utter_travel_booking_process:
+    - text: "Business trips should be booked at least 7–10 days in advance using the approved travel booking system."
+
+  utter_travel_allowances:
+    - text: "Per diem and mileage reimbursements are provided based on destination and mode of travel."
+
+  utter_travel_reimbursements_and_claims:
+    - text: "Submit travel expenses via the HRMS portal with receipts and travel approval documents."
+
+  utter_travel_class_guidelines:
+    - text: "Travel class approvals vary by employee grade. Economy class is standard unless otherwise specified."
+
+  utter_travel_insurance_and_advance:
+    - text: "Travel insurance is provided for all official trips. You may also request a travel advance for approved expenses."
+
+  utter_international_travel_approval:
+    - text: "International travel requires department head approval and visa arrangements as per destination guidelines."
+
+  utter_business_personal_combination:
+    - text: "Combining personal travel with business trips is allowed with prior approval and cost segregation."
+
+  utter_local_transportation:
+    - text: "Local transport expenses such as taxis or car rentals during travel are reimbursable as per policy limits."
+  utter_recognition_program_overview:
+    - text: "Our employee recognition programs celebrate achievements in innovation, service, safety, and performance."
+
+  utter_recognition_nomination_process:
+    - text: "You can nominate colleagues for awards using the online portal. Just provide details and a justification."
+
+  utter_recognition_award_categories:
+    - text: "Recognition categories include performance, long service, safety, customer service, innovation, and quality."
+
+  utter_spot_award_and_peer_recognition:
+    - text: "Spot awards and peer-to-peer recognition are quick ways to appreciate contributions. Submit through the HR platform."
+
+  utter_employee_of_the_month:
+    - text: "The Employee of the Month program highlights individuals showing outstanding contribution to their teams."
+
+  utter_chairman_award:
+    - text: "The Chairman's Award is a prestigious annual honor given for exceptional performance and strategic impact."
+
+  utter_recognition_rewards_and_frequency:
+    - text: "Recognition may include certificates, bonuses, trophies, or public acknowledgment. Awards are usually presented quarterly or annually."
+
+  utter_recognition_culture_promotion:
+    - text: "You can promote a culture of recognition by regularly appreciating efforts, using formal channels, and sharing success stories."
+  
+  utter_out_of_scope:
+    - text: "I'm sorry, but that's beyond my current capabilities or knowledge. For this query, I recommend contacting the relevant department directly or reaching out to the HR helpdesk at hr.helpdesk@tatasteel.com."
+    - text: "This topic falls outside my area of expertise. Please contact our HR department at hr.helpdesk@tatasteel.com or call the employee assistance line at 1800-XXX-XXXX for personalized help."
+    - text: "I don't have enough information to help with this specific query. Please reach out to your immediate supervisor or HR business partner for assistance with this matter."
+    - text: "That's a bit outside of what I'm trained to assist with. For accurate information on this topic, please check the employee handbook or contact the relevant department directly."
+    - text: "I apologize, but I can't provide guidance on this matter. This would be best addressed by speaking directly with HR or the concerned department for personalized assistance."
+
+actions:
+  - utter_greet
+  - utter_goodbye
+  - utter_hr_policies
+  - utter_safety_protocols
+  - utter_ppe_information
+  - utter_report_safety_incident
+  - utter_safety_training
+  - utter_emergency_procedures
+  - utter_machine_safety
+  - utter_safety_equipment_usage
+  - utter_chemical_safety
+  - utter_covid_safety
+  - utter_accident_prevention
+  - utter_safety_certifications
+  - utter_safety_compliance
+  - utter_safety_audits
+  - utter_safety_first_policy
+  - utter_general_workplace_safety
+  - utter_salary_date
+  - utter_payslip_query
+  - utter_access_salary_statement
+  - utter_payroll_process
+  - utter_salary_incorrect
+  - utter_bonus_calculation
+  - utter_registration_policy
+  - utter_tax_deductions
+  - utter_update_bank_details
+  - utter_salary_structure
+  - utter_increment_date
+  - utter_raise_payroll_query
+  - utter_salary_not_received
+  - utter_pf_deductions
+  - utter_salary_history
+  - utter_reimbursement_process
+  - utter_overtime_payment
+  - utter_variable_pay
+  - utter_general_salary_info
+  - utter_benefits
+  - utter_leave_application
+  - utter_training
+  - utter_company_info
+  - utter_products
+  - utter_product_info
+  - utter_location
+  - utter_password_reset
+  - utter_work_schedule
+  - utter_out_of_scope
+  - utter_it_support
+  - utter_general_code_of_conduct
+  - utter_code_of_conduct_location
+  - utter_ethical_guidelines
+  - utter_employee_behavior
+  - utter_violations_of_conduct
+  - utter_overview_performance_management
+  - utter_appraisal_process
+  - utter_rating_criteria
+  - utter_disagree_with_rating
+  - utter_performance_goal_setting
+  - utter_performance_improvement_plan
+  - utter_team_feedback
+  - utter_performance_metrics
+  - utter_hiring_process_overview
+  - utter_job_application
+  - utter_interview_process
+  - utter_recruitment_timeline
+  - utter_referral_program
+  - utter_onboarding_process
+  - utter_candidate_expectations
+  - utter_campus_recruitment
+  - utter_background_checks
+  - utter_onboarding_overview
+  - utter_first_day_experience
+  - utter_orientation_programs
+  - utter_onboarding_duration
+  - utter_onboarding_training
+  - utter_buddy_system
+  - utter_onboarding_documentation
+  - utter_first_week_expectations
+  - utter_tech_setup
+  - utter_onboarding_benefits
+  - utter_onboarding_support_contact
+  - utter_harassment_policy_overview
+  - utter_harassment_reporting
+  - utter_harassment_types
+  - utter_harassment_investigation
+  - utter_harassment_protection
+  - utter_harassment_training
+  - utter_diversity_overview
+  - utter_diversity_initiatives
+  - utter_inclusion_practices
+  - utter_diversity_metrics
+  - utter_support_for_diverse_groups
+  - utter_discrimination_reporting
+  - utter_grievance_filing_process
+  - utter_grievance_types_salary
+  - utter_grievance_types_workplace_issues
+  - utter_grievance_types_manager
+  - utter_grievance_types_discrimination
+  - utter_grievance_types_working_conditions
+  - utter_grievance_types_peer_conflict
+  - utter_grievance_timeline
+  - utter_grievance_confidentiality
+  - utter_grievance_escalation
+  - utter_grievance_committee
+  - utter_grievance_whistleblower
+  - utter_disciplinary_overview
+  - utter_disciplinary_attendance_violation
+  - utter_disciplinary_misconduct
+  - utter_disciplinary_gross_misconduct
+  - utter_disciplinary_performance_warning
+  - utter_disciplinary_integrity_violation
+  - utter_disciplinary_insubordination
+  - utter_disciplinary_verbal_warning
+  - utter_disciplinary_warning_policy
+  - utter_disciplinary_appeal
+  - utter_disciplinary_suspension
+  - utter_disciplinary_hearing
+  - utter_disciplinary_documentation
+  - utter_disciplinary_progressive_policy
+  - utter_disciplinary_representation_right
+  - utter_remote_work_overview
+  - utter_remote_work_days_allowed
+  - utter_remote_work_flexibility
+  - utter_remote_work_equipment
+  - utter_remote_work_apply
+  - utter_remote_work_hybrid_model
+  - utter_remote_work_hours
+  - utter_remote_work_productivity
+  - utter_remote_work_internet_allowance
+  - utter_remote_work_home_office
+  - utter_remote_work_meetings
+  - utter_remote_work_technical_issues
+  - utter_remote_work_location_policy
+  - utter_remote_work_balance
+  - utter_remote_work_tools
+  - utter_remote_work_eligibility
+  - utter_promotion_overview
+  - utter_promotion_cycle
+  - utter_promotion_criteria
+  - utter_promotion_fast_track
+  - utter_promotion_calibration
+  - utter_promotion_preparation
+  - utter_promotion_after_effect
+  - utter_promotion_appeal
+  - utter_career_opportunities
+  - utter_management_career_path
+  - utter_technical_career_path
+  - utter_career_guidance
+  - utter_cross_functional_movement
+  - utter_mentoring_and_workshops
+  - utter_succession_planning
+  - utter_resignation_process
+  - utter_notice_period_policy
+  - utter_exit_formalities
+  - utter_company_property_return
+  - utter_exit_interview_process
+  - utter_final_settlement
+  - utter_documents_after_exit
+  - utter_post_exit_benefits
+  - utter_knowledge_transfer_process
+  - utter_rehire_policy
+  - utter_post_exit_professionalism
+  - utter_confidentiality_overview
+  - utter_nda_and_obligation
+  - utter_sharing_and_classification
+  - utter_confidentiality_breach
+  - utter_document_management
+  - utter_conflict_policy_overview
+  - utter_conflict_disclosure_process
+  - utter_conflict_financial
+  - utter_conflict_personal
+  - utter_conflict_professional_relationships
+  - utter_conflict_resolution_process
+  - utter_wellness_overview
+  - utter_wellness_fitness_facilities
+  - utter_wellness_mental_health_support
+  - utter_wellness_health_checkups
+  - utter_wellness_assistance_program
+  - utter_wellness_counseling_services
+  - utter_wellness_stress_management
+  - utter_wellness_work_life_balance
+  - utter_wellness_yoga_classes
+  - utter_wellness_nutrition_guidance
+  - utter_wellness_challenges_participation
+  - utter_wellness_screenings
+  - utter_wellness_ergonomics_support
+  - utter_wellness_mindfulness_program
+  - utter_wellness_activity_tracking
+  - utter_wellness_incentives
+  - utter_wellness_disease_prevention
+  - utter_compensation_overview
+  - utter_compensation_basic_pay
+  - utter_compensation_variable_pay
+  - utter_compensation_bonus
+  - utter_compensation_allowances
+  - utter_compensation_increments
+  - utter_compensation_performance_incentives
+  - utter_compensation_overtime_payments
+  - utter_compensation_deductions
+  - utter_compensation_advance_salary
+  - utter_compensation_final_settlement
+  - utter_compensation_retention_bonus
+  - utter_overtime_policy_general
+  - utter_overtime_eligibility
+  - utter_overtime_calculation
+  - utter_overtime_claim_process
+  - utter_overtime_approval
+  - utter_overtime_types
+  - utter_overtime_payment_timing
+  - utter_compensatory_off_policy
+  - utter_shift_differential_policy
+  - utter_relocation_policy_general
+  - utter_relocation_expenses_covered
+  - utter_relocation_application_process
+  - utter_housing_and_accommodation
+  - utter_settling_and_transport_support
+  - utter_family_and_dependents_support
+  - utter_international_relocation
+  - utter_travel_policy_general
+  - utter_travel_booking_process
+  - utter_travel_allowances
+  - utter_travel_reimbursements_and_claims
+  - utter_travel_class_guidelines
+  - utter_travel_insurance_and_advance
+  - utter_international_travel_approval
+  - utter_business_personal_combination
+  - utter_local_transportation
+  - utter_recognition_program_overview
+  - utter_recognition_nomination_process
+  - utter_recognition_award_categories
+  - utter_spot_award_and_peer_recognition
+  - utter_employee_of_the_month
+  - utter_chairman_award
+  - utter_recognition_rewards_and_frequency
+  - utter_recognition_culture_promotion

@@ -1,0 +1,1203 @@
+version: "3.1"
+
+rules:
+  - rule: Greet user
+    steps:
+      - intent: greet
+      - action: utter_greet
+
+  - rule: Say goodbye
+    steps:
+      - intent: goodbye
+      - action: utter_goodbye
+
+  - rule: Provide HR policies information
+    steps:
+      - intent: hr_policies
+      - action: utter_hr_policies
+
+  - rule: Safety information
+    steps:
+    - intent: safety
+    - action: utter_safety
+
+  - rule: Payroll information
+    steps:
+    - intent: payroll
+    - action: utter_payroll
+
+  - rule: Benefits information
+    steps:
+    - intent: benefits
+    - action: utter_benefits
+
+  - rule: Location details
+    steps:
+    - intent: location
+    - action: utter_location
+
+
+
+  - rule: Provide safety protocols information
+    steps:
+      - intent: safety_protocols
+      - action: utter_safety_protocols
+
+  - rule: Provide PPE information
+    steps:
+      - intent: ppe_information
+      - action: utter_ppe_information
+
+  - rule: Provide safety incident reporting information
+    steps:
+      - intent: report_safety_incident
+      - action: utter_report_safety_incident
+
+  - rule: Provide safety training information
+    steps:
+      - intent: safety_training
+      - action: utter_safety_training
+
+  - rule: Provide emergency procedures information
+    steps:
+      - intent: emergency_procedures
+      - action: utter_emergency_procedures
+
+  - rule: Provide machine safety information
+    steps:
+      - intent: machine_safety
+      - action: utter_machine_safety
+
+  - rule: Provide safety equipment usage information
+    steps:
+      - intent: safety_equipment_usage
+      - action: utter_safety_equipment_usage
+
+  - rule: Provide chemical safety information
+    steps:
+      - intent: chemical_safety
+      - action: utter_chemical_safety
+
+  - rule: Provide COVID safety information
+    steps:
+      - intent: covid_safety
+      - action: utter_covid_safety
+
+  - rule: Provide accident prevention information
+    steps:
+      - intent: accident_prevention
+      - action: utter_accident_prevention
+
+  - rule: Provide safety certifications information
+    steps:
+      - intent: safety_certifications
+      - action: utter_safety_certifications
+
+  - rule: Provide safety compliance information
+    steps:
+      - intent: safety_compliance
+      - action: utter_safety_compliance
+
+  - rule: Provide safety audits information
+    steps:
+      - intent: safety_audits
+      - action: utter_safety_audits
+
+  - rule: Provide safety first policy information
+    steps:
+      - intent: safety_first_policy
+      - action: utter_safety_first_policy
+
+  - rule: Provide general workplace safety information
+    steps:
+      - intent: general_workplace_safety
+      - action: utter_general_workplace_safety
+
+  - rule: Provide salary date information
+    steps:
+      - intent: salary_date
+      - action: utter_salary_date
+
+  - rule: Handle payslip query
+    steps:
+      - intent: payslip_query
+      - action: utter_payslip_query
+
+  - rule: Provide salary statement access information
+    steps:
+      - intent: access_salary_statement
+      - action: utter_access_salary_statement
+
+  - rule: Explain payroll process
+    steps:
+      - intent: payroll_process
+      - action: utter_payroll_process
+
+  - rule: Handle incorrect salary query
+    steps:
+      - intent: salary_incorrect
+      - action: utter_salary_incorrect
+
+  - rule: Explain bonus calculation
+    steps:
+      - intent: bonus_calculation
+      - action: utter_bonus_calculation
+
+  - rule: Explain tax deductions
+    steps:
+      - intent: tax_deductions
+      - action: utter_tax_deductions
+
+  - rule: Update bank details
+    steps:
+      - intent: update_bank_details
+      - action: utter_update_bank_details
+
+  - rule: Structure of salary
+    steps:
+      - intent: salary_structure
+      - action: utter_salary_structure
+
+  - rule: Date of increment
+    steps:
+      - intent: increment_date
+      - action: utter_increment_date
+
+  - rule: Payroll related query
+    steps:
+      - intent: raise_payroll_query
+      - action: utter_raise_payroll_query
+
+  - rule: Salary issue
+    steps:
+      - intent: salary_not_received
+      - action: utter_salary_not_received
+
+  - rule: PF deduction
+    steps:
+      - intent: pf_deductions
+      - action: utter_pf_deductions
+
+  - rule: Salary history
+    steps:
+      - intent: salary_history
+      - action: utter_salary_history
+
+
+  - rule: reimbursement process
+    steps:
+      - intent: reimbursement_process
+      - action: utter_reimbursement_process
+
+
+  - rule: Payment regarding overtime
+    steps:
+      - intent: overtime_payment
+      - action: utter_overtime_payment
+
+  - rule: Regarding registration policy
+    steps:
+    - intent: registration_policy
+    - action: utter_registration_policy
+
+  - rule: Variable payment
+    steps:
+      - intent: variable_pay
+      - action: utter_variable_pay
+
+  - rule: General salary information
+    steps:
+      - intent: general_salary_info
+      - action: utter_general_salary_info
+
+  - rule: Respond to general code of conduct query
+    steps:
+    - intent: general_code_of_conduct
+    - action: utter_general_code_of_conduct
+
+  - rule: Respond to location of code of conduct
+    steps:
+    - intent: code_of_conduct_location
+    - action: utter_code_of_conduct_location
+
+  - rule: Respond to ethical guidelines
+    steps:
+    - intent: ethical_guidelines
+    - action: utter_ethical_guidelines
+
+  - rule: Respond to employee behavior expectations
+    steps:
+    - intent: employee_behavior
+    - action: utter_employee_behavior
+
+  - rule: Respond to violations of conduct
+    steps:
+    - intent: violations_of_conduct
+    - action: utter_violations_of_conduct
+
+  - rule: Respond to performance management overview
+    steps:
+    - intent: overview_performance_management
+    - action: utter_overview_performance_management
+
+  - rule: Respond to appraisal process
+    steps:
+    - intent: appraisal_process
+    - action: utter_appraisal_process
+
+  - rule: Respond to rating criteria
+    steps:
+    - intent: rating_criteria
+    - action: utter_rating_criteria
+
+  - rule: Respond to disagreement with performance rating
+    steps:
+    - intent: disagree_with_rating
+    - action: utter_disagree_with_rating
+
+  - rule: Respond to performance goal setting
+    steps:
+    - intent: performance_goal_setting
+    - action: utter_performance_goal_setting
+
+  - rule: Respond to performance improvement plan
+    steps:
+    - intent: performance_improvement_plan
+    - action: utter_performance_improvement_plan
+
+  - rule: Respond to team feedback process
+    steps:
+    - intent: team_feedback
+    - action: utter_team_feedback
+
+  - rule: Respond to performance metrics
+    steps:
+    - intent: performance_metrics
+    - action: utter_performance_metrics
+
+  - rule: Respond to hiring process overview
+    steps:
+    - intent: hiring_process_overview
+    - action: utter_hiring_process_overview
+
+  - rule: Respond to job application queries
+    steps:
+    - intent: job_application
+    - action: utter_job_application
+
+  - rule: Respond to interview process queries
+    steps:
+    - intent: interview_process
+    - action: utter_interview_process
+
+  - rule: Respond to recruitment timeline queries
+    steps:
+    - intent: recruitment_timeline
+    - action: utter_recruitment_timeline
+
+  - rule: Respond to referral program queries
+    steps:
+    - intent: referral_program
+    - action: utter_referral_program
+
+  - rule: Respond to onboarding process queries
+    steps:
+    - intent: onboarding_process
+    - action: utter_onboarding_process
+
+  - rule: Respond to candidate expectations
+    steps:
+    - intent: candidate_expectations
+    - action: utter_candidate_expectations
+
+  - rule: Respond to campus recruitment
+    steps:
+    - intent: campus_recruitment
+    - action: utter_campus_recruitment
+
+  - rule: Respond to background checks
+    steps:
+    - intent: background_checks
+    - action: utter_background_checks
+
+  - rule: Respond to onboarding overview
+    steps:
+    - intent: onboarding_overview
+    - action: utter_onboarding_overview
+
+  - rule: Respond to first day experience
+    steps:
+    - intent: first_day_experience
+    - action: utter_first_day_experience
+
+  - rule: Respond to orientation programs
+    steps:
+    - intent: orientation_programs
+    - action: utter_orientation_programs
+
+  - rule: Respond to onboarding duration
+    steps:
+    - intent: onboarding_duration
+    - action: utter_onboarding_duration
+
+  - rule: Respond to onboarding training
+    steps:
+    - intent: onboarding_training
+    - action: utter_onboarding_training
+
+  - rule: Respond to buddy system
+    steps:
+    - intent: buddy_system
+    - action: utter_buddy_system
+
+  - rule: Respond to onboarding documentation
+    steps:
+    - intent: onboarding_documentation
+    - action: utter_onboarding_documentation
+
+  - rule: Respond to first week expectations
+    steps:
+    - intent: first_week_expectations
+    - action: utter_first_week_expectations
+
+  - rule: Respond to tech setup queries
+    steps:
+    - intent: tech_setup
+    - action: utter_tech_setup
+
+  - rule: Respond to onboarding benefits
+    steps:
+    - intent: onboarding_benefits
+    - action: utter_onboarding_benefits
+
+  - rule: Respond to onboarding support contact
+    steps:
+    - intent: onboarding_support_contact
+    - action: utter_onboarding_support_contact
+
+  - rule: Respond to harassment policy overview
+    steps:
+    - intent: harassment_policy_overview
+    - action: utter_harassment_policy_overview
+
+  - rule: Respond to harassment reporting process
+    steps:
+    - intent: harassment_reporting
+    - action: utter_harassment_reporting
+
+  - rule: Respond to types of harassment
+    steps:
+    - intent: harassment_types
+    - action: utter_harassment_types
+
+  - rule: Respond to harassment investigation process
+    steps:
+    - intent: harassment_investigation
+    - action: utter_harassment_investigation
+
+  - rule: Respond to harassment protection measures
+    steps:
+    - intent: harassment_protection
+    - action: utter_harassment_protection
+
+  - rule: Respond to harassment training
+    steps:
+    - intent: harassment_training
+    - action: utter_harassment_training
+
+  - rule: Respond to diversity overview
+    steps:
+    - intent: diversity_overview
+    - action: utter_diversity_overview
+
+  - rule: Respond to diversity initiatives
+    steps:
+    - intent: diversity_initiatives
+    - action: utter_diversity_initiatives
+
+  - rule: Respond to inclusion practices
+    steps:
+    - intent: inclusion_practices
+    - action: utter_inclusion_practices
+
+  - rule: Respond to diversity metrics
+    steps:
+    - intent: diversity_metrics
+    - action: utter_diversity_metrics
+
+  - rule: Respond to support for diverse groups
+    steps:
+    - intent: support_for_diverse_groups
+    - action: utter_support_for_diverse_groups
+
+  - rule: Respond to discrimination reporting
+    steps:
+    - intent: discrimination_reporting
+    - action: utter_discrimination_reporting
+
+  - rule: Respond to grievance filing process
+    steps:
+    - intent: grievance_filing_process
+    - action: utter_grievance_filing_process
+
+  - rule: Respond to salary-related grievances
+    steps:
+    - intent: grievance_types_salary
+    - action: utter_grievance_types_salary
+
+  - rule: Respond to workplace issue grievances
+    steps:
+    - intent: grievance_types_workplace_issues
+    - action: utter_grievance_types_workplace_issues
+
+  - rule: Respond to manager-related grievances
+    steps:
+    - intent: grievance_types_manager
+    - action: utter_grievance_types_manager
+
+  - rule: Respond to discrimination grievances
+    steps:
+    - intent: grievance_types_discrimination
+    - action: utter_grievance_types_discrimination
+
+  - rule: Respond to working condition grievances
+    steps:
+    - intent: grievance_types_working_conditions
+    - action: utter_grievance_types_working_conditions
+
+  - rule: Respond to peer conflict grievance
+    steps:
+    - intent: grievance_types_peer_conflict
+    - action: utter_grievance_types_peer_conflict
+
+  - rule: Respond to grievance timeline
+    steps:
+    - intent: grievance_timeline
+    - action: utter_grievance_timeline
+
+  - rule: Respond to grievance confidentiality
+    steps:
+    - intent: grievance_confidentiality
+    - action: utter_grievance_confidentiality
+
+  - rule: Respond to grievance escalation
+    steps:
+    - intent: grievance_escalation
+    - action: utter_grievance_escalation
+
+  - rule: Respond to grievance committee
+    steps:
+    - intent: grievance_committee
+    - action: utter_grievance_committee
+
+  - rule: Respond to whistleblower protection
+    steps:
+    - intent: grievance_whistleblower
+    - action: utter_grievance_whistleblower
+
+  - rule: Respond to disciplinary process overview
+    steps:
+    - intent: disciplinary_overview
+    - action: utter_disciplinary_overview
+
+  - rule: Respond to attendance violations
+    steps:
+    - intent: disciplinary_attendance_violation
+    - action: utter_disciplinary_attendance_violation
+
+  - rule: Respond to misconduct
+    steps:
+    - intent: disciplinary_misconduct
+    - action: utter_disciplinary_misconduct
+
+  - rule: Respond to gross misconduct
+    steps:
+    - intent: disciplinary_gross_misconduct
+    - action: utter_disciplinary_gross_misconduct
+
+  - rule: Respond to performance warnings
+    steps:
+    - intent: disciplinary_performance_warning
+    - action: utter_disciplinary_performance_warning
+
+  - rule: Respond to integrity violations
+    steps:
+    - intent: disciplinary_integrity_violation
+    - action: utter_disciplinary_integrity_violation
+
+  - rule: Respond to insubordination
+    steps:
+    - intent: disciplinary_insubordination
+    - action: utter_disciplinary_insubordination
+
+  - rule: Respond to disciplinary verbal warning
+    steps:
+    - intent: disciplinary_verbal_warning
+    - action: utter_disciplinary_verbal_warning
+
+  - rule: Respond to disciplinary warning policy
+    steps:
+    - intent: disciplinary_warning_policy
+    - action: utter_disciplinary_warning_policy
+
+  - rule: Respond to disciplinary appeal
+    steps:
+    - intent: disciplinary_appeal
+    - action: utter_disciplinary_appeal
+
+  - rule: Respond to disciplinary suspension
+    steps:
+    - intent: disciplinary_suspension
+    - action: utter_disciplinary_suspension
+
+  - rule: Respond to disciplinary hearing
+    steps:
+    - intent: disciplinary_hearing
+    - action: utter_disciplinary_hearing
+
+  - rule: Respond to disciplinary documentation
+    steps:
+    - intent: disciplinary_documentation
+    - action: utter_disciplinary_documentation
+
+  - rule: Respond to progressive discipline policy
+    steps:
+    - intent: disciplinary_progressive_policy
+    - action: utter_disciplinary_progressive_policy
+
+  - rule: Respond to employee representation rights
+    steps:
+    - intent: disciplinary_representation_right
+    - action: utter_disciplinary_representation_right
+
+  - rule: Respond to remote work overview
+    steps:
+    - intent: remote_work_overview
+    - action: utter_remote_work_overview
+
+  - rule: Respond to allowed remote work days
+    steps:
+    - intent: remote_work_days_allowed
+    - action: utter_remote_work_days_allowed
+
+  - rule: Respond to remote work flexibility
+    steps:
+    - intent: remote_work_flexibility
+    - action: utter_remote_work_flexibility
+
+  - rule: Respond to remote work equipment
+    steps:
+    - intent: remote_work_equipment
+    - action: utter_remote_work_equipment
+
+  - rule: Respond to applying for remote work
+    steps:
+    - intent: remote_work_apply
+    - action: utter_remote_work_apply
+
+  - rule: Respond to hybrid work model
+    steps:
+    - intent: remote_work_hybrid_model
+    - action: utter_remote_work_hybrid_model
+
+  - rule: Respond to remote work hours
+    steps:
+    - intent: remote_work_hours
+    - action: utter_remote_work_hours
+
+  - rule: Respond to remote work productivity
+    steps:
+    - intent: remote_work_productivity
+    - action: utter_remote_work_productivity
+
+  - rule: Respond to internet allowance for remote work
+    steps:
+    - intent: remote_work_internet_allowance
+    - action: utter_remote_work_internet_allowance
+
+  - rule: Respond to home office setup support
+    steps:
+    - intent: remote_work_home_office
+    - action: utter_remote_work_home_office
+
+  - rule: Respond to remote work meetings
+    steps:
+    - intent: remote_work_meetings
+    - action: utter_remote_work_meetings
+
+  - rule: Respond to technical issues during remote work
+    steps:
+    - intent: remote_work_technical_issues
+    - action: utter_remote_work_technical_issues
+
+  - rule: Respond to remote work location policy
+    steps:
+    - intent: remote_work_location_policy
+    - action: utter_remote_work_location_policy
+
+  - rule: Respond to work-life balance in remote work
+    steps:
+    - intent: remote_work_balance
+    - action: utter_remote_work_balance
+
+  - rule: Respond to remote work tools
+    steps:
+    - intent: remote_work_tools
+    - action: utter_remote_work_tools
+
+  - rule: Respond to remote work eligibility
+    steps:
+    - intent: remote_work_eligibility
+    - action: utter_remote_work_eligibility
+
+  - rule: Respond to promotion overview
+    steps:
+    - intent: promotion_overview
+    - action: utter_promotion_overview
+
+  - rule: Respond to promotion cycle
+    steps:
+    - intent: promotion_cycle
+    - action: utter_promotion_cycle
+
+  - rule: Respond to promotion criteria
+    steps:
+    - intent: promotion_criteria
+    - action: utter_promotion_criteria
+
+  - rule: Respond to fast track promotion
+    steps:
+    - intent: promotion_fast_track
+    - action: utter_promotion_fast_track
+
+  - rule: Respond to promotion calibration
+    steps:
+    - intent: promotion_calibration
+    - action: utter_promotion_calibration
+
+  - rule: Respond to promotion preparation
+    steps:
+    - intent: promotion_preparation
+    - action: utter_promotion_preparation
+
+  - rule: Respond to post-promotion effects
+    steps:
+    - intent: promotion_after_effect
+    - action: utter_promotion_after_effect
+
+  - rule: Respond to promotion appeal
+    steps:
+    - intent: promotion_appeal
+    - action: utter_promotion_appeal
+
+  - rule: Respond to career opportunities
+    steps:
+    - intent: career_opportunities
+    - action: utter_career_opportunities
+
+  - rule: Respond to management career path
+    steps:
+    - intent: management_career_path
+    - action: utter_management_career_path
+
+  - rule: Respond to technical career path
+    steps:
+    - intent: technical_career_path
+    - action: utter_technical_career_path
+
+  - rule: Respond to career guidance
+    steps:
+    - intent: career_guidance
+    - action: utter_career_guidance
+
+  - rule: Respond to cross-functional movement
+    steps:
+    - intent: cross_functional_movement
+    - action: utter_cross_functional_movement
+
+  - rule: Respond to mentoring and workshops
+    steps:
+    - intent: mentoring_and_workshops
+    - action: utter_mentoring_and_workshops
+
+  - rule: Respond to succession planning
+    steps:
+    - intent: succession_planning
+    - action: utter_succession_planning
+
+  - rule: Respond to resignation process
+    steps:
+    - intent: resignation_process
+    - action: utter_resignation_process
+
+  - rule: Respond to notice period policy
+    steps:
+    - intent: notice_period_policy
+    - action: utter_notice_period_policy
+
+  - rule: Respond to exit formalities
+    steps:
+    - intent: exit_formalities
+    - action: utter_exit_formalities
+
+  - rule: Respond to company property return
+    steps:
+    - intent: company_property_return
+    - action: utter_company_property_return
+
+  - rule: Respond to exit interview process
+    steps:
+    - intent: exit_interview_process
+    - action: utter_exit_interview_process
+
+  - rule: Respond to final settlement process
+    steps:
+    - intent: final_settlement
+    - action: utter_final_settlement
+
+  - rule: Respond to documents provided after exit
+    steps:
+    - intent: documents_after_exit
+    - action: utter_documents_after_exit
+
+  - rule: Respond to post-exit benefits
+    steps:
+    - intent: post_exit_benefits
+    - action: utter_post_exit_benefits
+
+  - rule: Respond to knowledge transfer process
+    steps:
+    - intent: knowledge_transfer_process
+    - action: utter_knowledge_transfer_process
+
+  - rule: Respond to rehire policy
+    steps:
+    - intent: rehire_policy
+    - action: utter_rehire_policy
+
+  - rule: Respond to post-exit professionalism
+    steps:
+    - intent: post_exit_professionalism
+    - action: utter_post_exit_professionalism
+
+  - rule: Respond to confidentiality overview
+    steps:
+    - intent: confidentiality_overview
+    - action: utter_confidentiality_overview
+
+  - rule: Respond to NDA and obligation
+    steps:
+    - intent: nda_and_obligation
+    - action: utter_nda_and_obligation
+
+  - rule: Respond to information sharing and classification
+    steps:
+    - intent: sharing_and_classification
+    - action: utter_sharing_and_classification
+
+  - rule: Respond to confidentiality breach
+    steps:
+    - intent: confidentiality_breach
+    - action: utter_confidentiality_breach
+
+  - rule: Respond to document management policy
+    steps:
+    - intent: document_management
+    - action: utter_document_management
+
+  - rule: Respond to conflict of interest overview
+    steps:
+    - intent: conflict_policy_overview
+    - action: utter_conflict_policy_overview
+
+  - rule: Respond to conflict disclosure process
+    steps:
+    - intent: conflict_disclosure_process
+    - action: utter_conflict_disclosure_process
+
+  - rule: Respond to financial conflict of interest
+    steps:
+    - intent: conflict_financial
+    - action: utter_conflict_financial
+
+  - rule: Respond to personal conflict of interest
+    steps:
+    - intent: conflict_personal
+    - action: utter_conflict_personal
+
+  - rule: Respond to professional relationship conflict
+    steps:
+    - intent: conflict_professional_relationships
+    - action: utter_conflict_professional_relationships
+
+  - rule: Respond to conflict resolution process
+    steps:
+    - intent: conflict_resolution_process
+    - action: utter_conflict_resolution_process
+
+  - rule: Respond to wellness overview
+    steps:
+    - intent: wellness_overview
+    - action: utter_wellness_overview
+
+  - rule: Respond to wellness fitness facilities
+    steps:
+    - intent: wellness_fitness_facilities
+    - action: utter_wellness_fitness_facilities
+
+  - rule: Respond to wellness mental health support
+    steps:
+    - intent: wellness_mental_health_support
+    - action: utter_wellness_mental_health_support
+
+  - rule: Respond to wellness health checkups
+    steps:
+    - intent: wellness_health_checkups
+    - action: utter_wellness_health_checkups
+
+  - rule: Respond to wellness assistance program
+    steps:
+    - intent: wellness_assistance_program
+    - action: utter_wellness_assistance_program
+
+  - rule: Respond to wellness counseling services
+    steps:
+    - intent: wellness_counseling_services
+    - action: utter_wellness_counseling_services
+
+  - rule: Respond to wellness stress management
+    steps:
+    - intent: wellness_stress_management
+    - action: utter_wellness_stress_management
+
+  - rule: Respond to wellness work-life balance
+    steps:
+    - intent: wellness_work_life_balance
+    - action: utter_wellness_work_life_balance
+
+  - rule: Respond to wellness yoga classes
+    steps:
+    - intent: wellness_yoga_classes
+    - action: utter_wellness_yoga_classes
+
+  - rule: Respond to wellness nutrition guidance
+    steps:
+    - intent: wellness_nutrition_guidance
+    - action: utter_wellness_nutrition_guidance
+
+  - rule: Respond to wellness challenges participation
+    steps:
+    - intent: wellness_challenges_participation
+    - action: utter_wellness_challenges_participation
+
+  - rule: Respond to wellness screenings
+    steps:
+    - intent: wellness_screenings
+    - action: utter_wellness_screenings
+
+  - rule: Respond to wellness ergonomics support
+    steps:
+    - intent: wellness_ergonomics_support
+    - action: utter_wellness_ergonomics_support
+
+  - rule: Respond to wellness mindfulness program
+    steps:
+    - intent: wellness_mindfulness_program
+    - action: utter_wellness_mindfulness_program
+
+  - rule: Respond to wellness activity tracking
+    steps:
+    - intent: wellness_activity_tracking
+    - action: utter_wellness_activity_tracking
+
+  - rule: Respond to wellness incentives
+    steps:
+    - intent: wellness_incentives
+    - action: utter_wellness_incentives
+
+  - rule: Respond to wellness disease prevention
+    steps:
+    - intent: wellness_disease_prevention
+    - action: utter_wellness_disease_prevention
+
+  - rule: Respond to compensation overview
+    steps:
+    - intent: compensation_overview
+    - action: utter_compensation_overview
+
+  - rule: Respond to compensation basic pay
+    steps:
+    - intent: compensation_basic_pay
+    - action: utter_compensation_basic_pay
+
+  - rule: Respond to compensation variable pay
+    steps:
+    - intent: compensation_variable_pay
+    - action: utter_compensation_variable_pay
+
+  - rule: Respond to compensation bonus
+    steps:
+    - intent: compensation_bonus
+    - action: utter_compensation_bonus
+
+  - rule: Respond to compensation allowances
+    steps:
+    - intent: compensation_allowances
+    - action: utter_compensation_allowances
+
+  - rule: Respond to compensation increments
+    steps:
+    - intent: compensation_increments
+    - action: utter_compensation_increments
+
+  - rule: Respond to compensation performance incentives
+    steps:
+    - intent: compensation_performance_incentives
+    - action: utter_compensation_performance_incentives
+
+  - rule: Respond to compensation overtime payments
+    steps:
+    - intent: compensation_overtime_payments
+    - action: utter_compensation_overtime_payments
+
+  - rule: Respond to compensation deductions
+    steps:
+    - intent: compensation_deductions
+    - action: utter_compensation_deductions
+
+  - rule: Respond to compensation advance salary
+    steps:
+    - intent: compensation_advance_salary
+    - action: utter_compensation_advance_salary
+
+  - rule: Respond to compensation final settlement
+    steps:
+    - intent: compensation_final_settlement
+    - action: utter_compensation_final_settlement
+
+  - rule: Respond to compensation retention bonus
+    steps:
+    - intent: compensation_retention_bonus
+    - action: utter_compensation_retention_bonus
+
+  - rule: Respond to general overtime policy
+    steps:
+    - intent: overtime_policy_general
+    - action: utter_overtime_policy_general
+
+  - rule: Respond to overtime eligibility
+    steps:
+    - intent: overtime_eligibility
+    - action: utter_overtime_eligibility
+
+  - rule: Respond to overtime calculation
+    steps:
+    - intent: overtime_calculation
+    - action: utter_overtime_calculation
+
+  - rule: Respond to overtime claim process
+    steps:
+    - intent: overtime_claim_process
+    - action: utter_overtime_claim_process
+
+  - rule: Respond to overtime approval
+    steps:
+    - intent: overtime_approval
+    - action: utter_overtime_approval
+
+  - rule: Respond to overtime types
+    steps:
+    - intent: overtime_types
+    - action: utter_overtime_types
+
+  - rule: Respond to overtime payment timing
+    steps:
+    - intent: overtime_payment_timing
+    - action: utter_overtime_payment_timing
+
+  - rule: Respond to compensatory off policy
+    steps:
+    - intent: compensatory_off_policy
+    - action: utter_compensatory_off_policy
+
+  - rule: Respond to shift differential policy
+    steps:
+    - intent: shift_differential_policy
+    - action: utter_shift_differential_policy
+
+  - rule: Respond to general relocation policy
+    steps:
+    - intent: relocation_policy_general
+    - action: utter_relocation_policy_general
+
+  - rule: Respond to relocation expenses covered
+    steps:
+    - intent: relocation_expenses_covered
+    - action: utter_relocation_expenses_covered
+
+  - rule: Respond to relocation application process
+    steps:
+    - intent: relocation_application_process
+    - action: utter_relocation_application_process
+
+  - rule: Respond to housing and accommodation
+    steps:
+    - intent: housing_and_accommodation
+    - action: utter_housing_and_accommodation
+
+  - rule: Respond to settling and transport support
+    steps:
+    - intent: settling_and_transport_support
+    - action: utter_settling_and_transport_support
+
+  - rule: Respond to family and dependents support
+    steps:
+    - intent: family_and_dependents_support
+    - action: utter_family_and_dependents_support
+
+  - rule: Respond to international relocation
+    steps:
+    - intent: international_relocation
+    - action: utter_international_relocation
+
+  - rule: Respond to general travel policy
+    steps:
+    - intent: travel_policy_general
+    - action: utter_travel_policy_general
+
+  - rule: Respond to travel booking process
+    steps:
+    - intent: travel_booking_process
+    - action: utter_travel_booking_process
+
+  - rule: Respond to travel allowances
+    steps:
+    - intent: travel_allowances
+    - action: utter_travel_allowances
+
+  - rule: Respond to travel reimbursements and claims
+    steps:
+    - intent: travel_reimbursements_and_claims
+    - action: utter_travel_reimbursements_and_claims
+
+  - rule: Respond to travel class guidelines
+    steps:
+    - intent: travel_class_guidelines
+    - action: utter_travel_class_guidelines
+
+  - rule: Respond to travel insurance and advance
+    steps:
+    - intent: travel_insurance_and_advance
+    - action: utter_travel_insurance_and_advance
+
+  - rule: Respond to international travel approval
+    steps:
+    - intent: international_travel_approval
+    - action: utter_international_travel_approval
+
+  - rule: Respond to business and personal travel combination
+    steps:
+    - intent: business_personal_combination
+    - action: utter_business_personal_combination
+
+  - rule: Respond to local transportation
+    steps:
+    - intent: local_transportation
+    - action: utter_local_transportation
+
+  - rule: Respond to recognition program overview
+    steps:
+    - intent: recognition_program_overview
+    - action: utter_recognition_program_overview
+
+  - rule: Respond to recognition nomination process
+    steps:
+    - intent: recognition_nomination_process
+    - action: utter_recognition_nomination_process
+
+  - rule: Respond to recognition award categories
+    steps:
+    - intent: recognition_award_categories
+    - action: utter_recognition_award_categories
+
+  - rule: Respond to spot award and peer recognition
+    steps:
+    - intent: spot_award_and_peer_recognition
+    - action: utter_spot_award_and_peer_recognition
+
+  - rule: Respond to employee of the month
+    steps:
+    - intent: employee_of_the_month
+    - action: utter_employee_of_the_month
+
+  - rule: Respond to chairman award
+    steps:
+    - intent: chairman_award
+    - action: utter_chairman_award
+
+  - rule: Respond to recognition rewards and frequency
+    steps:
+    - intent: recognition_rewards_and_frequency
+    - action: utter_recognition_rewards_and_frequency
+
+  - rule: Respond to recognition culture promotion
+    steps:
+    - intent: recognition_culture_promotion
+    - action: utter_recognition_culture_promotion
+
+  - rule: Handle benefits inquiry
+    steps:
+      - intent: benefits
+      - action: utter_benefits
+
+  - rule: Handle leave application
+    steps:
+      - intent: leave_application
+      - action: utter_leave_application
+
+  - rule: Provide training information
+    steps:
+      - intent: training
+      - action: utter_training
+
+  - rule: Provide company information
+    steps:
+      - intent: company_info
+      - action: utter_company_info
+
+  - rule: Handle products inquiry
+    steps:
+      - intent: products
+      - action: utter_products
+
+  - rule: Provide product information
+    steps:
+      - intent: product_info
+      - action: utter_product_info
+
+  - rule: Provide location information
+    steps:
+      - intent: location
+      - action: utter_location
+
+  - rule: Handle password reset request
+    steps:
+      - intent: password_reset
+      - action: utter_password_reset
+
+  - rule: Provide work schedule information
+    steps:
+      - intent: work_schedule
+      - action: utter_work_schedule
+
+  - rule: Handle IT support request
+    steps:
+      - intent: it_support
+      - action: utter_it_support
+
+  - rule: Handle out of scope queries
+    steps:
+      - intent: out_of_scope
+      - action: utter_out_of_scope
+
+

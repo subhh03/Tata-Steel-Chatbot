@@ -1,0 +1,255 @@
+version: "3.1"
+
+stories:
+  - story: Greet and provide HR policy information
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: hr_policies
+      - action: utter_hr_policies
+
+  - story: Greet and handle safety protocols
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: safety_protocols
+      - action: utter_safety_protocols
+
+  - story: Safety incident reporting conversation
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: report_safety_incident
+      - action: utter_report_safety_incident
+      - intent: safety_training
+      - action: utter_safety_training
+      - intent: goodbye
+      - action: utter_goodbye
+
+  - story: Emergency procedures and equipment usage
+    steps:
+      - intent: emergency_procedures
+      - action: utter_emergency_procedures
+      - intent: safety_equipment_usage
+      - action: utter_safety_equipment_usage
+      - intent: goodbye
+      - action: utter_goodbye
+
+  - story: Machine and chemical safety conversation
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: machine_safety
+      - action: utter_machine_safety
+      - intent: chemical_safety
+      - action: utter_chemical_safety
+      - intent: accident_prevention
+      - action: utter_accident_prevention
+
+  - story: Salary information conversation
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: salary_date
+      - action: utter_salary_date
+      - intent: payslip_query
+      - action: utter_payslip_query
+      - intent: access_salary_statement
+      - action: utter_access_salary_statement
+      - intent: goodbye
+      - action: utter_goodbye
+
+  - story: Payroll issues handling
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: salary_incorrect
+      - action: utter_salary_incorrect
+      - intent: payroll_process
+      - action: utter_payroll_process
+      - intent: goodbye
+      - action: utter_goodbye
+
+  - story: Compensation and benefits conversation
+    steps:
+      - intent: bonus_calculation
+      - action: utter_bonus_calculation
+      - intent: tax_deductions
+      - action: utter_tax_deductions
+      - intent: benefits
+      - action: utter_benefits
+
+  - story: Leave application and work schedule
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: leave_application
+      - action: utter_leave_application
+      - intent: work_schedule
+      - action: utter_work_schedule
+      - intent: goodbye
+      - action: utter_goodbye
+
+  - story: IT support and password reset
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: it_support
+      - action: utter_it_support
+      - intent: password_reset
+      - action: utter_password_reset
+      - intent: goodbye
+      - action: utter_goodbye
+
+  - story: Company and product information
+    steps:
+      - intent: company_info
+      - action: utter_company_info
+      - intent: products
+      - action: utter_products
+      - intent: product_info
+      - action: utter_product_info
+      - intent: location
+      - action: utter_location
+
+  - story: HR policy - Code of conduct and harassment
+    steps:
+      - intent: general_code_of_conduct
+      - action: utter_general_code_of_conduct
+      - intent: harassment_policy_overview
+      - action: utter_harassment_policy_overview
+      - intent: harassment_reporting
+      - action: utter_harassment_reporting
+
+  - story: HR policy - Grievance and disciplinary
+    steps:
+      - intent: grievance_filing_process
+      - action: utter_grievance_filing_process
+      - intent: disciplinary_overview
+      - action: utter_disciplinary_overview
+
+  - story: Remote work and promotion
+    steps:
+      - intent: remote_work_overview
+      - action: utter_remote_work_overview
+      - intent: promotion_overview
+      - action: utter_promotion_overview
+
+  - story: Career development path
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: promotion_overview
+      - action: utter_promotion_overview
+      - intent: career_opportunities
+      - action: utter_career_opportunities
+      - intent: management_career_path
+      - action: utter_management_career_path
+      - intent: technical_career_path
+      - action: utter_technical_career_path
+      - intent: goodbye
+      - action: utter_goodbye
+
+  - story: Employee exit process
+    steps:
+      - intent: resignation_process
+      - action: utter_resignation_process
+      - intent: notice_period_policy
+      - action: utter_notice_period_policy
+      - intent: exit_formalities
+      - action: utter_exit_formalities
+      - intent: final_settlement
+      - action: utter_final_settlement
+
+  - story: Employee wellness programs
+    steps:
+      - intent: wellness_overview
+      - action: utter_wellness_overview
+      - intent: wellness_fitness_facilities
+      - action: utter_wellness_fitness_facilities
+      - intent: wellness_mental_health_support
+      - action: utter_wellness_mental_health_support
+
+  - story: Compensation structure discussion
+    steps:
+      - intent: compensation_overview
+      - action: utter_compensation_overview
+      - intent: compensation_basic_pay
+      - action: utter_compensation_basic_pay
+      - intent: compensation_variable_pay
+      - action: utter_compensation_variable_pay
+      - intent: compensation_bonus
+      - action: utter_compensation_bonus
+
+  - story: Overtime and work policies
+    steps:
+      - intent: overtime_policy_general
+      - action: utter_overtime_policy_general
+      - intent: overtime_eligibility
+      - action: utter_overtime_eligibility
+      - intent: overtime_calculation
+      - action: utter_overtime_calculation
+      - intent: overtime_claim_process
+      - action: utter_overtime_claim_process
+
+  - story: Travel and relocation policies
+    steps:
+      - intent: travel_policy_general
+      - action: utter_travel_policy_general
+      - intent: travel_booking_process
+      - action: utter_travel_booking_process
+      - intent: relocation_policy_general
+      - action: utter_relocation_policy_general
+      - intent: relocation_expenses_covered
+      - action: utter_relocation_expenses_covered
+
+  - story: Employee recognition programs
+    steps:
+      - intent: recognition_program_overview
+      - action: utter_recognition_program_overview
+      - intent: recognition_nomination_process
+      - action: utter_recognition_nomination_process
+      - intent: recognition_award_categories
+      - action: utter_recognition_award_categories
+      - intent: spot_award_and_peer_recognition
+      - action: utter_spot_award_and_peer_recognition
+
+  - story: Performance management discussion
+    steps:
+      - intent: overview_performance_management
+      - action: utter_overview_performance_management
+      - intent: appraisal_process
+      - action: utter_appraisal_process
+      - intent: rating_criteria
+      - action: utter_rating_criteria
+      - intent: performance_goal_setting
+      - action: utter_performance_goal_setting
+
+  - story: Onboarding process for new employees
+    steps:
+      - intent: onboarding_overview
+      - action: utter_onboarding_overview
+      - intent: first_day_experience
+      - action: utter_first_day_experience
+      - intent: orientation_programs
+      - action: utter_orientation_programs
+      - intent: tech_setup
+      - action: utter_tech_setup
+
+  - story: Confidentiality policies
+    steps:
+      - intent: confidentiality_overview
+      - action: utter_confidentiality_overview
+      - intent: nda_and_obligation
+      - action: utter_nda_and_obligation
+      - intent: document_management
+      - action: utter_document_management
+
+  - story: Conflict of interest policy
+    steps:
+      - intent: conflict_policy_overview
+      - action: utter_conflict_policy_overview
+      - intent: conflict_disclosure_process
+      - action: utter_conflict_disclosure_process
+      - intent: conflict_resolution_process
+      - action: utter_conflict_resolution_process

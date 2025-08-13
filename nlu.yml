@@ -1,0 +1,2491 @@
+version: "3.1"
+
+nlu:
+  - intent: greet
+    examples: |
+      - Hello
+      - Hi
+      - Hey there
+      - Good morning
+      - Good afternoon
+      - Good evening
+      - Greetings
+      - Hello there
+      - Hi there
+      - Hey
+      - How are you?
+      - Nice to meet you
+
+  - intent: goodbye
+    examples: |
+      - Goodbye
+      - Bye
+      - See you later
+      - Have a nice day
+      - Farewell
+      - Take care
+      - Until next time
+      - See you soon
+      - I need to go now
+      - Talk to you later
+
+  - intent: safety
+    examples: |
+      - What are the safety protocols?
+      - Tell me about the safety measures
+      - Tell me about safety guidelines
+      - I need safety guidelines
+      - What safety guidelines are there?
+      - What are the safety measures?
+      - Can you share the safety protocols?
+      - Please provide safety guidelines
+      - I want to know about safety protocols
+      - Give me the safety measures
+      - Can you tell me the safety protocols?
+      - Share the safety guidelines with me
+      - What are the safety rules?
+      - Tell me the safety protocols
+
+  - intent: payroll
+    examples: |
+      - When is salary date?
+      - Tell me about payroll
+      -Tell me about payroll & compensation
+      - pay structure information
+      - What is the salary date?
+      - Tell me the salary date
+      - When do we get salary?
+      - What is the date for salary?
+      - Salary date, please
+      - Give me salary date
+      - When is the next salary date?
+      - Information about pay structure
+      - Can you tell me about the pay structure?
+      - Please provide pay structure information
+      - I want to know the pay structure
+      - Tell me about pay structure
+
+
+  - intent: benefits
+    examples: |
+      - What benefits do employees get?
+      -Tell me about benefits
+      -Tell me about benefits & wellness
+      - Tell me about [health insurance](benefit_type)
+      - How to apply for [educational assistance](benefit_type)?
+      - What are the [retirement benefits](benefit_type)?
+      - Tell me about [maternity benefits](benefit_type)
+      - How to claim [medical reimbursement](benefit_type)?
+      - What [wellness programs](benefit_type) are available?
+      - Tell me about [employee discounts](benefit_type)
+      - How does the [meal subsidy](benefit_type) work?
+      - What are the [transportation benefits](benefit_type)?
+      - Tell me about the [housing loan scheme](benefit_type)
+      - How to avail [childcare benefits](benefit_type)?
+      - What are the [leave benefits](benefit_type)?
+      - Tell me about [life insurance](benefit_type) coverage
+      - How to access [employee assistance program](benefit_type)?
+      - What [recreational facilities](benefit_type) are available?
+      - Tell me about [skill development](benefit_type) benefits
+      - [health insurance](benefit_type)
+      - [retirement](benefit_type) benefits
+      - [maternity](benefit_type)
+
+  - intent: hr_policies
+    examples: |
+      - Tell me about HR policies
+      - What are the company policies?
+      - I need information on employee policies
+      - Where can I find the HR handbook?
+      - What's the policy on [work from home](policy_type)
+      - Tell me about the [dress code](policy_type)
+      - What are the company values?
+      - I want to know about the [code of conduct](policy_type)
+      - What is the [attendance policy](policy_type)?
+      - Tell me about [workplace ethics](policy_type)
+      - What are the rules for [remote working](policy_type)?
+      - I need information on [employee benefits policy](policy_type)
+      - What's the policy on [overtime](policy_type)?
+      - Tell me about [performance evaluation](policy_type) policy
+      - What is the [sexual harassment](policy_type) policy?
+      - Information on [employee grievance](policy_type) policy
+      - What's the policy on [internal job postings](policy_type)?
+      - [work from home](policy_type) policy
+      - [dress code](policy_type)
+      - [code of conduct](policy_type)
+  
+  - intent: registration_policy
+    examples: |
+      - What is the registration process?
+      - Tell me about tata steel registration process
+      - Can you explain the registration process?
+      - How do I register at Tata Steel?
+      - What steps are involved in registration?
+      - Describe the Tata Steel registration process
+      - How can I register with Tata Steel?
+      - Please explain the registration process
+
+  - intent: safety_protocols
+    examples: |
+      - What are safety protocols?
+      - Tell me about safety measures
+      - safety procedures
+      - safety protocols
+      - What are the safety procedures?
+      - Can you share the safety protocols?
+      - Please tell me about safety protocols
+      - I want to know about safety measures
+      - Give me the safety protocols
+      - What safety protocols should I follow?
+      - Tell me the safety procedures
+
+  - intent: ppe_information
+    examples: |
+      - What PPE is required?
+      - Tell me about protective gear
+      - What equipment should I wear for safety?
+      - What protective equipment do I need?
+      - Which PPE is necessary?
+      - What safety gear should I use?
+      - What kind of PPE is required?
+      - List the required PPE
+      - What are the necessary protective items?
+      - Tell me which PPE to wear
+
+  - intent: report_safety_incident
+    examples: |
+      - How to report a safety incident?
+      - I want to report an accident
+      - Who to contact in case of a safety issue?
+      - How do I report an accident?
+      - Who should I inform about a safety incident?
+      - Where do I report a safety issue?
+      - How can I report a safety incident?
+      - Whom do I contact for reporting an accident?
+      - What is the process to report a safety incident?
+      - I need to report a safety issue
+
+  - intent: safety_training
+    examples: |
+      - Tell me about safety training
+      - Is there safety training for employees?
+      - Do I need to attend safety workshops?
+      - Are there safety training sessions?
+      - Is safety training mandatory?
+      - How do I join safety training?
+      - What is covered in safety training?
+      - Information about safety workshops
+      - Do employees get safety training?
+      - Are safety workshops available?
+
+  - intent: emergency_procedures
+    examples: |
+      - What are the emergency procedures?
+      - What's the fire evacuation plan?
+      - What to do in case of emergency?
+      - Tell me the emergency procedures
+      - What should I do during an emergency?
+      - What is the emergency plan?
+      - How do I follow emergency procedures?
+      - Steps for emergency evacuation
+      - What actions to take in an emergency?
+      - Describe the emergency procedures
+
+  - intent: machine_safety
+    examples: |
+      - Tell me about machine safety
+      - What are the machine safety protocols?
+      - Guidelines for machine safety
+      - How to stay safe around machines?
+      - machine safety
+
+  - intent: safety_equipment_usage
+    examples: |
+      - How to use safety equipment?
+      - Guide me on using safety tools properly
+      - How should I operate safety equipment?
+      - Instructions for using safety tools
+      - Proper way to use safety equipment
+
+  - intent: chemical_safety
+    examples: |
+      - Tell me about chemical handling safety
+      - How to handle chemicals safely?
+      - Guidelines for chemical safety
+      - Safe practices for handling chemicals
+      - What are the rules for chemical safety?
+
+  - intent: covid_safety
+    examples: |
+      - What are the COVID safety measures?
+      - COVID protocols at the workplace?
+      - What COVID guidelines should I follow?
+      - Tell me about COVID precautions at work
+      - What are the COVID safety rules?
+
+  - intent: accident_prevention
+    examples: |
+      - How to prevent workplace accidents?
+      - Give tips to avoid accidents at work
+      - Ways to prevent accidents on the job
+      - How can I avoid workplace accidents?
+      - Accident prevention tips for employees
+
+  - intent: safety_certifications
+    examples: |
+      - What are the safety certifications?
+      - Do we need any safety certifications?
+      - List the required safety certifications
+      - Are safety certifications mandatory?
+      - Information about safety certifications
+
+  - intent: safety_compliance
+    examples: |
+      - Tell me about safety compliance
+      - What are compliance rules for safety?
+      - Explain safety compliance requirements
+      - How to ensure safety compliance?
+      - What does safety compliance involve?
+
+  - intent: safety_audits
+    examples: |
+      - I need information on safety audits
+      - How are safety audits conducted?
+      - Tell me about the safety audit process
+      - What happens during a safety audit?
+      - Explain safety audits
+
+  - intent: safety_first_policy
+    examples: |
+      - What's the safety first policy?
+      - Explain the company's safety first approach
+      - Tell me about the safety first policy
+      - What does safety first mean here?
+      - Describe the safety first approach
+
+
+  - intent: general_workplace_safety
+    examples: |
+      - how to be safe at work
+      - general safety guidelines
+      - tips for staying safe at work
+      - workplace safety advice
+      - basic safety guidelines for work
+
+  - intent: salary_date
+    examples: |
+      - When is the salary date?
+      - What day of the month is salary credited?
+      - When will I get paid?
+      - On which date is salary deposited?
+      - Salary credit date?
+
+  - intent: payslip_query
+    examples: |
+      - I have a question about my payslip
+      - I can't understand my payslip
+      - What do the deductions on my payslip mean?
+      - Can you explain my payslip?
+      - I need help with my payslip
+
+  - intent: access_salary_statement
+    examples: |
+      - How to access my salary statement?
+      - Where can I view my monthly pay statement?
+      - How to download salary slips?
+      - Where do I find my salary statement?
+      - Steps to access pay slips
+
+  - intent: payroll_process
+    examples: |
+      - Tell me about the payroll process
+      - Tell me about payroll portal
+      - How is salary processed each month?
+      - Explain payroll processing
+      - What is the payroll process?
+      - Describe how payroll works
+
+  - intent: salary_incorrect
+    examples: |
+      - My salary is incorrect
+      - I received the wrong amount
+      - My payment seems short
+      - There is an error in my salary
+      - Salary credited is not correct
+
+  - intent: bonus_calculation
+    examples: |
+      - How are bonuses calculated?
+      - Explain bonus structure
+      - How do performance bonuses work?
+      - Bonus calculation method
+      - How is my bonus determined?
+
+  - intent: tax_deductions
+    examples: |
+      - Information on tax deductions
+      - What tax is deducted from salary?
+      - How is TDS calculated?
+      - Explain salary tax deductions
+      - What are the deductions for tax?
+
+  - intent: update_bank_details
+    examples: |
+      - How to update my bank details?
+      - I changed my bank account
+      - How to change salary account?
+      - Update my salary bank account
+      - Change my bank details for salary
+
+
+  - intent: salary_structure
+    examples: |
+      - Tell me about the salary structure
+      - What's included in my pay?
+      - Explain CTC components
+      - What are the components of my salary?
+      - Give details of salary structure
+
+  - intent: increment_date
+    examples: |
+      - When will I receive my increment?
+      - When is the next salary hike?
+      - Increment schedule?
+      - When is my salary increment due?
+      - Date for next increment?
+
+  - intent: raise_payroll_query
+    examples: |
+      - How to raise a payroll query?
+      - Whom should I contact for salary issues?
+      - Where to submit payroll complaint?
+      - How do I report a payroll problem?
+      - Payroll query submission process
+
+  - intent: salary_not_received
+    examples: |
+      - I didn't receive my salary
+      - My salary hasn't been credited
+      - What to do if salary is not paid?
+      - Salary not credited to my account
+      - I have not got my salary
+
+  - intent: pf_deductions
+    examples: |
+      - Tell me about provident fund deductions
+      - What is PF deduction from salary?
+      - How much is deducted for PF?
+      - PF deduction details
+      - Explain PF deductions
+
+  - intent: salary_history
+    examples: |
+      - How to check my salary history?
+      - I want to see my past payslips
+      - Where can I find salary records?
+      - Show my salary history
+      - Access previous salary slips
+
+  - intent: reimbursement_process
+    examples: |
+      - What's the process for reimbursements?
+      - How to claim reimbursements?
+      - Where to upload reimbursement bills?
+      - Reimbursement claim process
+      - How do I get reimbursed?
+
+  - intent: overtime_payment
+    examples: |
+      - How are overtime payments calculated?
+      - What is the OT rate?
+      - Do I get paid for overtime?
+      - Overtime payment details
+      - How much do I earn for overtime?
+
+  - intent: variable_pay
+    examples: |
+      - Tell me about variable pay
+      - What is variable component in salary?
+      - How is variable pay determined?
+      - Variable pay calculation
+      - Explain variable pay in my salary
+
+  - intent: general_salary_info
+    examples: |
+      - salary information
+      - monthly pay
+      - pay structure
+      - details about my salary
+      - salary related info
+
+
+  - intent: benefits
+    examples: |
+      - What benefits do employees get?
+      - Tell me about [health insurance](benefit_type)
+      - How to apply for [educational assistance](benefit_type)?
+      - What are the [retirement benefits](benefit_type)?
+      - Tell me about [maternity benefits](benefit_type)
+      - How to claim [medical reimbursement](benefit_type)?
+      - What [wellness programs](benefit_type) are available?
+      - Tell me about [employee discounts](benefit_type)
+      - How does the [meal subsidy](benefit_type) work?
+      - What are the [transportation benefits](benefit_type)?
+      - Tell me about the [housing loan scheme](benefit_type)
+      - How to avail [childcare benefits](benefit_type)?
+      - What are the [leave benefits](benefit_type)?
+      - Tell me about [life insurance](benefit_type) coverage
+      - How to access [employee assistance program](benefit_type)?
+      - What [recreational facilities](benefit_type) are available?
+      - Tell me about [skill development](benefit_type) benefits
+      - [health insurance](benefit_type)
+      - [retirement](benefit_type) benefits
+      - [maternity](benefit_type)
+
+  - intent: leave_application
+    examples: |
+      - How to apply for leave?
+      - What is the leave policy?
+      - I want to take [vacation](leave_type)
+      - How many leaves do I have?
+      - Process for [sick leave](leave_type)
+      - How to check leave balance?
+      - I need [emergency leave](leave_type)
+      - Tell me about [maternity leave](leave_type)
+      - How to apply for [paternity leave](leave_type)?
+      - What's the process for leave cancellation?
+      - Tell me about [compensatory off](leave_type)
+      - How to extend my leave?
+      - What's the policy on [unpaid leave](leave_type)?
+      - Tell me about [study leave](leave_type)
+      - How to apply for [bereavement leave](leave_type)?
+      - What's the process for [half-day leave](leave_type)?
+      - Tell me about [earned leave](leave_type) encashment
+      - [sick leave](leave_type)
+      - [vacation](leave_type)
+      - [personal leave](leave_type)
+
+  - intent: training
+    examples: |
+      - What training programs are available?
+      - Tell me about training
+      - Tell me about training & development
+      - How to enroll for a training course?
+      - Tell me about [technical training](training_type)
+      - Are there any [management training](training_type) programs?
+      - How to access online learning modules?
+      - What [certification courses](training_type) are offered?
+      - Tell me about [skill development](training_type) programs
+      - I need [safety training](training_type)
+      - How to get [leadership training](training_type)?
+      - What's the process for external training?
+      - Tell me about [new employee orientation](training_type)
+      - How to suggest a training program?
+      - What are the mandatory trainings?
+      - Tell me about [e-learning](training_type) resources
+      - How to apply for [higher education](training_type) support?
+      - What's the training calendar?
+      - Tell me about [cross-functional](training_type) training opportunities
+      - [technical training](training_type)
+      - [safety training](training_type)
+      - [leadership](training_type) skills
+
+  - intent: company_info
+    examples: |
+      - Tell me about Tata Steel
+      - Who owns Tata Steel?
+      - When was Tata Steel founded?
+      - Where are your manufacturing plants?
+      - How big is Tata Steel?
+      - What is Tata Steel's market share?
+      - Tell me about your company history
+      - Who is the CEO of Tata Steel?
+      - How many employees does Tata Steel have?
+      - What's your annual production capacity?
+      - Where is Tata Steel headquartered?
+      - Is Tata Steel an Indian company?
+      - Tell me about your global presence
+      - What are Tata Steel's values?
+      - Which industries do you serve?
+      - Is Tata Steel listed on the stock exchange?
+      - What is your company's vision?
+      - company history
+      - about tata steel
+      - tata steel information
+
+  - intent: products
+    examples: |
+      - What products does Tata Steel make?
+      - Tell me about your product range
+      - Do you make steel beams?
+      - What types of steel do you produce?
+      - Tell me about construction steel products
+      - Do you make automotive steel?
+      - What flat products do you offer?
+      - Tell me about long products
+      - Do you make steel pipes?
+      - What special steels do you manufacture?
+      - Tell me about your value-added products
+      - Do you make stainless steel?
+      - What are your flagship products?
+      - Tell me about wire products
+      - Do you make railway tracks?
+      - What products are available for homebuilding?
+      - Tell me about your steel for appliances
+      - steel products
+      - product catalog
+      - types of steel
+
+  - intent: product_info
+    examples: |
+      - What are the specifications of your [TMT bars](product_type)?
+      - Tell me about the quality of your [steel](product_type)
+      - What grade of [steel](product_type) do you offer?
+      - Is your [steel](product_type) IS certified?
+      - What's the tensile strength of your [beams](product_type)?
+      - Do you have BIS approved [products](product_type)?
+      - What's the thickness range available for [steel plates](product_type)?
+      - Tell me about the dimensions of [H-beams](product_type)
+      - What standards do your [products](product_type) meet?
+      - Are your [products](product_type) corrosion-resistant?
+      - What's the chemical composition of your [rebars](product_type)?
+      - Do you have different grades of [steel bars](product_type) available?
+      - What are the technical specifications of [galvanized sheets](product_type)?
+      - Tell me about [product](product_type) durability
+      - What's the weight per meter of your [wire rods](product_type)?
+      - Do you have product catalogs for [construction steel](product_type)?
+      - Are your [products](product_type) tested for quality?
+      - [steel bar](product_type)
+      - [TMT bars](product_type)
+      - [H-beam](product_type)
+      - [wire rod](product_type)
+      - [cold rolled](product_type) steel
+      - [hot rolled](product_type) steel
+      - [flat products](product_type)
+      - [rebar](product_type)
+      - steel [coils](product_type)
+      - [construction steel](product_type)
+      - [automotive steel](product_type)
+
+  - intent: location
+    examples: |
+      - Where are Tata Steel plants located?
+      - Do you have an office in [Mumbai](location_name)?
+      - Where is the nearest Tata Steel dealer?
+      - How many locations do you have?
+      - Is there a Tata Steel office near me?
+      - Where is [Jamshedpur](location_name) plant?
+      - Tell me about your global locations
+      - Do you have manufacturing in [Europe](location_name)?
+      - Where can I buy Tata Steel products?
+      - How many plants do you have in [India](location_name)?
+      - Where is your headquarters?
+      - Do you have distribution centers?
+      - Where is your R&D facility?
+      - How to find Tata Steel authorized dealers?
+      - Do you have international offices?
+      - Where is your customer service center?
+      - Tell me about your sales network
+      - [jamshedpur](location_name) plant
+      - office in [mumbai](location_name)
+      - [kalinganagar](location_name) facility
+
+  - intent: password_reset
+    examples: |
+      - I forgot my password
+      - How to reset password?
+      - Can't login to my account
+      - Need to change my password
+      - Password not working
+      - How to recover my account?
+      - Reset my login credentials
+      - My account is locked
+      - Help with password
+      - Can't remember my password
+      - How to create a new password?
+      - System won't accept my password
+      - Need password assistance
+      - How to unlock my account?
+      - Password expired
+      - Need to update security credentials
+      - How to change my username?
+      - forgot password
+      - can't login
+      - reset credentials
+
+  - intent: work_schedule
+    examples: |
+      - What are the working hours?
+      - Tell me about shift timings
+      - What's the office schedule?
+      - When does the night shift start?
+      - What are the holiday working hours?
+      - Tell me about flexible working
+      - What's the roster for this month?
+      - How to check my shift schedule?
+      - What are weekend working hours?
+      - Tell me about break timings
+      - How to request shift change?
+      - What's the overtime schedule?
+      - Tell me about reporting time
+      - What's the policy on late coming?
+      - How to apply for shift swap?
+      - What are the plant operation hours?
+      - Tell me about working days
+      - working hours
+      - shift timings
+      - work days
+
+  - intent: it_support
+    examples: |
+      - I need IT help
+      - My [computer](it_issue) is not working
+      - How to access [email](it_issue) remotely?
+      - I can't connect to the [network](it_issue)
+      - Need [software](it_issue) installation
+      - How to access the [intranet](it_issue)?
+      - My [system](it_issue) is slow
+      - How to request IT equipment?
+      - Need help with [VPN access](it_issue)
+      - Tell me about IT security policy
+      - How to report IT issues?
+      - I need access to a [system](it_issue)
+      - My [printer](it_issue) is not working
+      - How to update my [software](it_issue)?
+      - Need help with [video conferencing](it_issue)
+      - How to recover deleted [files](it_issue)?
+      - Tell me about data [backup](it_issue) procedure
+      - [email](it_issue) not working
+      - [internet](it_issue) connection issues
+      - [laptop](it_issue) problems
+
+  - intent: out_of_scope
+    examples: |
+      - What's the weather like today?
+      - Tell me a joke
+      - Who won the cricket match?
+      - How to make pizza?
+      - Who is the president of USA?
+      - What's your favorite movie?
+      - Can you write a poem?
+      - Where can I buy groceries?
+      - What's the stock market doing?
+      - Tell me about quantum physics
+      - How to learn coding?
+      - Recipe for biryani
+      - Book a flight ticket for me
+      - What's 2+2?
+      - Who is your creator?
+      - Can we be friends?
+      - Tell me your life story
+      - Do you believe in aliens?
+
+  # New HR policy specific intents
+  - intent: general_code_of_conduct
+    examples: |
+      - Tell me about code of conduct
+      - What is the company's code of conduct?
+      - Explain the code of conduct policy
+      - Is there a code of ethics?
+      - code of conduct guidelines
+
+  - intent: code_of_conduct_location
+    examples: |
+      - Where can I find the code of conduct?
+      - Where is the document for code of conduct?
+      - Is the code of conduct on the portal?
+      - How do I access the code of conduct?
+      - Where is the code of conduct located?
+
+  - intent: ethical_guidelines
+    examples: |
+      - What are the ethical guidelines?
+      - Tell me about business ethics
+      - What principles guide our work?
+      - What is considered ethical behavior?
+      - Explain the ethical guidelines
+
+  - intent: employee_behavior
+    examples: |
+      - What are the professional standards at Tata Steel?
+      - How should I conduct myself at work?
+      - employee behavior standards
+      - professional conduct
+      - What is expected employee behavior?
+
+  - intent: violations_of_conduct
+    examples: |
+      - What actions violate the code of conduct?
+      - What are the consequences of violating the code?
+      - How to report code of conduct violations?
+      - What is a violation of the code of conduct?
+      - How do I report a conduct violation?
+
+  - intent: overview_performance_management
+    examples: |
+      - How does performance management work?
+      - Tell me about performance evaluations
+      - appraisal system
+      - performance review
+      - evaluation process
+
+  - intent: appraisal_process
+    examples: |
+      - What's the appraisal process?
+      - What's the timeline for performance cycle?
+      - Who conducts performance evaluations?
+      - How often are performance reviews done?
+      - Explain the appraisal process
+
+  - intent: rating_criteria
+    examples: |
+      - How are [outstanding](performance_rating) ratings determined?
+      - What should I do to get an [excellent](performance_rating) rating?
+      - What's the rating scale for evaluations?
+      - What's considered [exceptional](performance_rating) performance?
+      - How do I achieve an [outstanding](performance_rating) rating?
+
+  - intent: disagree_with_rating
+    examples: |
+      - What if I disagree with my [average](performance_rating) rating?
+      - How does [below expectations](performance_rating) affect my career?
+      - What should I do if I don't agree with my [average](performance_rating) rating?
+      - How to handle disagreement with my [below expectations](performance_rating) rating?
+      - What happens if I contest my [average](performance_rating) rating?
+
+  - intent: performance_goal_setting
+    examples: |
+      - How to set performance goals?
+      - How to prepare for performance discussion?
+      - Tips for setting performance goals
+      - How do I create my performance goals?
+      - Steps to set performance goals
+
+  - intent: performance_improvement_plan
+    examples: |
+      - What's a performance improvement plan?
+      - Tell me about performance improvement plan?
+      - What is a PIP?
+      - Explain performance improvement plan
+      - How does a performance improvement plan work?
+
+  - intent: team_feedback
+    examples: |
+      - How to give feedback to my team members?
+      - Where to give feedback?
+      - How do I share feedback with my team?
+      - Giving feedback to team members
+      - What's the process for team feedback?
+
+  - intent: performance_metrics
+    examples: |
+      - Tell me about performance metrics
+      - What are performance metrics
+      - Explain performance metrics
+      - What metrics are used for performance?
+      - List performance metrics
+
+  - intent: hiring_process_overview
+    examples: |
+      - How does the hiring process work?
+      - What's the recruitment procedure?
+      - hiring process
+      - Explain the hiring process
+      - Describe the recruitment process
+
+  - intent: job_application
+    examples: |
+      - Tell me about job applications
+      - How to apply for internal positions?
+      - job openings
+      - career opportunities
+      - How do I apply for a job?
+
+  - intent: interview_process
+    examples: |
+      - What's the interview process like?
+      - How many rounds of interviews are there?
+      - What tests are part of recruitment?
+      - How to prepare for interviews?
+      - Tell me about the interview process
+
+  - intent: recruitment_timeline
+    examples: |
+      - How long does the hiring process take?
+      - How to check application status?
+      - What is the recruitment timeline?
+      - How much time does hiring take?
+      - Duration of the recruitment process
+
+  - intent: referral_program
+    examples: |
+      - Do you have employee referral program?
+      - Any employee referal program
+      - Is there a referral program for employees?
+      - Tell me about employee referral program
+      - How does the referral program work?
+
+  - intent: onboarding_process
+    examples: |
+      - What's the onboarding process after selection?
+      - Tell me about the probation period
+      - How does onboarding work after hiring?
+      - What happens during onboarding?
+      - Steps in the onboarding process
+
+  - intent: candidate_expectations
+    examples: |
+      - What are you looking for in candidates?
+      - What's the selection criteria?
+      - What qualities are expected in candidates?
+      - What is the candidate selection process?
+      - What do you expect from applicants?
+
+  - intent: campus_recruitment
+    examples: |
+      - Tell me about campus recruitment
+      - Campus recruitment
+      - How does campus recruitment work?
+      - Process for campus recruitment
+      - Is there a campus hiring program?
+
+  - intent: background_checks
+    examples: |
+      - What background checks are conducted?
+      - Any background checks?
+      - Are background checks required?
+      - What is checked in background verification?
+      - Tell me about background verification
+
+  - intent: onboarding_overview
+    examples: |
+      - What's the onboarding process?
+      - How are new employees integrated?
+      - joining formalities
+      - new employee orientation
+      - Overview of onboarding
+
+  - intent: first_day_experience
+    examples: |
+      - Tell me about the first day at work
+      - first day procedures
+      - What happens on the first day?
+      - Describe first day experience
+      - First day at the company
+
+  - intent: orientation_programs
+    examples: |
+      - What orientation programs exist?
+      - Is there an employee handbook?
+      - Tell me about the welcome kit
+      - What is included in orientation?
+      - Orientation program details
+
+  - intent: onboarding_duration
+    examples: |
+      - How long is the onboarding period?
+      - What's the probationary period?
+      - Duration of onboarding period?
+      - How many months is the probation?
+      - What is the length of onboarding?
+
+  - intent: onboarding_training
+    examples: |
+      - What training do new employees receive?
+      - What systems training is provided?
+      - Is there any training for new hires?
+      - What induction training is given?
+      - Do new employees get training?
+
+  - intent: buddy_system
+    examples: |
+      - Is there a buddy system for new joiners?
+      - New joiners system?
+      - Do new employees get a buddy?
+      - Buddy program for new joiners?
+      - Is a buddy assigned to new hires?
+
+  - intent: onboarding_documentation
+    examples: |
+      - What documentation is needed for onboarding?
+      - Any documentation needed for onboarding?
+      - Which documents are required for onboarding?
+      - List of documents for onboarding?
+      - What papers do I need for onboarding?
+
+  - intent: first_week_expectations
+    examples: |
+      - What to expect in the first week?
+      - First week expectations?
+      - What happens in the first week?
+      - What should I expect during my first week?
+      - Activities in the first week?
+
+  - intent: tech_setup
+    examples: |
+      - How to set up employee accounts?
+      - How to get building access?
+      - How do I get my email set up?
+      - IT setup for new employees?
+      - Steps for technical setup?
+
+  - intent: onboarding_benefits
+    examples: |
+      - When do benefits start for new employees?
+      - New employees benefits
+      - When are benefits activated for new hires?
+      - Benefits eligibility for new employees?
+      - When do I get employee benefits?
+
+  - intent: onboarding_support_contact
+    examples: |
+      - Who to contact with questions during onboarding?
+      - To whom we can contact during onboarding
+      - Whom should I reach out to for onboarding help?
+      - Who assists with onboarding queries?
+      - Onboarding support contact person?
+
+  - intent: harassment_policy_overview
+    examples: |
+      - What is the harassment policy?
+      - What's the POSH policy?
+      - harassment reporting procedure
+      - What's the zero tolerance policy?
+      - Tell me about the anti-harassment policy
+
+
+  - intent: harassment_reporting
+    examples: |
+      - What's the process for harassment complaints?
+      - How to report sexual harassment?
+      - How to address racial harassment?
+      - Tell me about the Internal Complaints Committee
+      - How do I file a harassment complaint?
+
+  - intent: harassment_types
+    examples: |
+      - What constitutes workplace harassment?
+      - Tell me about bullying prevention
+      - What's considered verbal harassment?
+      - What's online harassment?
+      - What are the types of workplace harassment?
+
+  - intent: harassment_investigation
+    examples: |
+      - How are harassment cases investigated?
+      - What actions are taken against harassers?
+      - Explain the investigation process for harassment
+      - How does the company handle harassment cases?
+      - Steps involved in harassment investigation
+
+  - intent: harassment_protection
+    examples: |
+      - What protection exists for harassment victims?
+      - How to support harassment victims?
+      - What safeguards are in place for victims?
+      - Protection measures for harassment cases
+      - How are victims of harassment protected?
+
+  - intent: harassment_training
+    examples: |
+      - Is harassment training mandatory?
+      - How to prevent workplace harassment?
+      - sexual harassment prevention
+      - workplace bullying
+      - Is there training for harassment prevention?
+
+  - intent: diversity_overview
+    examples: |
+      - Tell me about diversity policies
+      - What's the diversity statement?
+      - inclusive workplace
+      - workforce diversity
+      - What is Tata Steel's approach to diversity?
+
+  - intent: diversity_initiatives
+    examples: |
+      - What diversity initiatives exist?
+      - What diversity training is available?
+      - equality programs
+      - How to promote inclusivity in teams?
+      - Diversity programs at Tata Steel
+
+  - intent: inclusion_practices
+    examples: |
+      - How does Tata Steel promote inclusion?
+      - What's the non-discrimination policy?
+      - What's the equal opportunity policy?
+      - Inclusion practices at the company
+      - How is inclusion encouraged at work?
+
+
+  - intent: diversity_metrics
+    examples: |
+      - What's the gender diversity ratio?
+      - How diverse is leadership?
+      - How do you measure diversity success?
+      - Tell me about diversity hiring goals
+      - What are the diversity statistics?
+
+  - intent: support_for_diverse_groups
+    examples: |
+      - Are there employee resource groups?
+      - How do you support differently-abled employees?
+      - What accommodations are available?
+      - Support for diverse employee groups
+      - How are minority groups supported?
+
+  - intent: discrimination_reporting
+    examples: |
+      - How to report discrimination?
+      - I want to report discrimination.
+      - What is the process for reporting discrimination?
+      - Where do I report discrimination?
+      - How can discrimination be reported?
+
+  - intent: grievance_filing_process
+    examples: |
+      - How to file a grievance?
+      - Tell me about the grievance mechanism
+      - complaint procedure
+      - employee concerns
+      - Who can file a grievance?
+
+  - intent: grievance_types_salary
+    examples: |
+      - What's the process for salary complaints?
+      - I have a salary-related grievance
+      - How do I complain about salary issues?
+      - Salary grievance process
+      - Reporting salary disputes
+
+  - intent: grievance_types_workplace_issues
+    examples: |
+      - How to report workplace issues?
+      - workplace dispute resolution
+      - Reporting issues at the workplace
+      - How do I raise workplace concerns?
+      - Workplace problem resolution process
+
+  - intent: grievance_types_manager
+    examples: |
+      - Who handles manager grievances?
+      - I want to talk about manager grievances.
+      - Where do I report manager grievances?
+      - Manager grievance process
+      - How to address grievances with managers?
+
+  - intent: grievance_types_discrimination
+    examples: |
+      - How are discrimination complaints addressed?
+      - I want to address about discrimination complaints
+      - Discrimination grievance process
+      - How to file a discrimination complaint?
+      - Steps for addressing discrimination issues
+
+  - intent: grievance_types_working_conditions
+    examples: |
+      - How to raise working conditions concerns?
+      - How can I raise working condition concerns
+      - Reporting concerns about working conditions
+      - Working conditions grievance process
+      - How to complain about working conditions?
+
+  - intent: grievance_types_peer_conflict
+    examples: |
+      - How to resolve peer conflict issues?
+      - Resolve peer conflict issues
+      - Peer conflict resolution process
+      - How do I handle peer conflicts?
+      - Steps to resolve issues with peers
+
+  - intent: grievance_timeline
+    examples: |
+      - What's the timeline for grievance resolution?
+      - What happens after filing a grievance?
+      - How long does grievance resolution take?
+      - Grievance process timeline
+      - Timeframe for resolving grievances
+
+  - intent: grievance_confidentiality
+    examples: |
+      - Is grievance reporting confidential?
+      - Can I raise anonymous grievances?
+      - Are grievances kept confidential?
+      - Confidentiality of grievance process
+      - Can I report grievances anonymously?
+
+  - intent: grievance_escalation
+    examples: |
+      - How to escalate unresolved grievances?
+      - Is there an appeal process for grievances?
+      - Grievance escalation process
+      - What if my grievance is not resolved?
+      - How do I appeal a grievance decision?
+
+  - intent: grievance_committee
+    examples: |
+      - What's the grievance redressal committee?
+      - Tell me about grievanceredressal committee
+      - What is the role of grievance committee?
+      - Grievance committee details
+      - Who is on the grievance redressal committee?
+
+  - intent: grievance_whistleblower
+    examples: |
+      - Tell me about the whistleblower policy
+      - What is whistleblower policy
+      - Explain the whistleblower policy
+      - Whistleblower protection policy
+      - How does the whistleblower policy work?
+
+  - intent: disciplinary_overview
+    examples: |
+      - What's the disciplinary process?
+      - Tell me about disciplinary actions
+      - corrective action process
+      - employee discipline
+      - workplace violations
+
+  - intent: disciplinary_attendance_violation
+    examples: |
+      - How are attendance violations handled?
+      - What is the policy for repeated late arrivals?
+      - What happens if I am late often?
+      - Attendance violation consequences
+      - How does the company address attendance issues?
+
+  - intent: disciplinary_misconduct
+    examples: |
+      - What happens for misconduct?
+      - What is the action taken for employee misconduct?
+      - How is misconduct dealt with?
+      - Disciplinary action for misconduct
+      - What are the steps for employee misconduct?
+
+  - intent: disciplinary_gross_misconduct
+    examples: |
+      - What's considered gross misconduct?
+      - Can you list some examples of gross misconduct?
+      - What qualifies as gross misconduct?
+      - Examples of gross misconduct
+      - How is gross misconduct defined?
+
+  - intent: disciplinary_performance_warning
+    examples: |
+      - What's a performance warning?
+      - When does someone get a performance warning?
+      - What leads to a performance warning?
+      - Reasons for performance warnings
+      - Performance warning process
+
+  - intent: disciplinary_integrity_violation
+    examples: |
+      - How are integrity violations addressed?
+      - What disciplinary action is taken for ethical breaches?
+      - Integrity violation consequences
+      - What happens after an integrity violation?
+      - Handling breaches of integrity
+
+  - intent: disciplinary_insubordination
+    examples: |
+      - What's considered insubordination?
+      - How does the company deal with insubordination?
+      - What is insubordination at work?
+      - Insubordination policy
+      - Actions for insubordination
+
+  - intent: disciplinary_verbal_warning
+    examples: |
+      - What's a verbal warning?
+      - When is a verbal warning issued?
+      - Why do employees get verbal warnings?
+      - Verbal warning procedure
+      - What triggers a verbal warning?
+
+  - intent: disciplinary_warning_policy
+    examples: |
+      - How many warnings before termination?
+      - How long do warnings stay on record?
+      - Warning policy details
+      - Number of warnings allowed
+      - Warning retention period
+
+  - intent: disciplinary_appeal
+    examples: |
+      - How to appeal disciplinary decisions?
+      - Can I challenge a disciplinary action?
+      - Disciplinary action appeal process
+      - How do I contest a disciplinary decision?
+      - Steps to appeal a disciplinary measure
+
+  - intent: disciplinary_suspension
+    examples: |
+      - What's the process for suspension?
+      - When does an employee get suspended?
+      - Suspension procedure
+      - Reasons for employee suspension
+      - How is suspension decided?
+
+  - intent: disciplinary_hearing
+    examples: |
+      - Tell me about disciplinary hearings
+      - What happens during a disciplinary hearing?
+      - Disciplinary hearing process
+      - What is a disciplinary hearing?
+      - Steps in a disciplinary hearing
+
+  - intent: disciplinary_documentation
+    examples: |
+      - What documentation occurs for discipline?
+      - Is disciplinary action recorded in employee files?
+      - Disciplinary documentation process
+      - Are records kept for disciplinary actions?
+      - How is discipline documented?
+
+  - intent: disciplinary_progressive_policy
+    examples: |
+      - What's the progressive discipline policy?
+      - How does the step-by-step disciplinary system work?
+      - Explain progressive discipline
+      - Progressive discipline steps
+      - What is the progressive discipline process?
+
+  - intent: disciplinary_representation_right
+    examples: |
+      - What's the right to representation?
+      - right to representation
+      - Do I have the right to representation?
+      - Representation rights during discipline
+      - Can I have someone represent me?
+
+  - intent: remote_work_overview
+    examples: |
+      - What's the remote work policy?
+      - work from home guidelines
+      - telecommuting policy
+      - hybrid workplace
+      - Remote work overview
+
+  - intent: remote_work_days_allowed
+    examples: |
+      - How many days can I work from home?
+      - Number of days I can work from home
+      - How many remote work days are allowed?
+      - Allowed work from home days?
+      - Maximum days for remote work
+
+  - intent: remote_work_flexibility
+    examples: |
+      - Tell me about flexible remote working
+      - what is flexible working
+      - Explain flexible work options
+      - Flexible work arrangements?
+      - What does flexible remote work mean?
+
+  - intent: remote_work_equipment
+    examples: |
+      - What equipment is provided for remote work?
+      - What is required for work from home?
+      - Equipment needed for remote work
+      - What tools are provided for working remotely?
+      - Work from home equipment list
+
+  - intent: remote_work_apply
+    examples: |
+      - How to apply for work from home?
+      - Work from home application.
+      - Application process for remote work
+      - How do I request work from home?
+      - Steps to apply for remote work
+
+  - intent: remote_work_hybrid_model
+    examples: |
+      - What's the hybrid work model?
+      - Tell me about hybrid work model?
+      - Explain hybrid working
+      - What is hybrid work arrangement?
+      - Hybrid work policy details
+
+  - intent: remote_work_hours
+    examples: |
+      - Are there core working hours for remote employees?
+      - Working hours for virtual employees?
+      - What are the remote work hours?
+      - Core hours for remote work?
+      - Virtual employee work hours
+
+  - intent: remote_work_productivity
+    examples: |
+      - How is productivity measured remotely?
+      - How is productivity measured virtually?
+      - Remote productivity measurement
+      - Ways to measure productivity for remote work
+      - How do you track remote work productivity?
+
+  - intent: remote_work_internet_allowance
+    examples: |
+      - What's the internet allowance policy?
+      - Internet policy?
+      - Is there an internet reimbursement for remote work?
+      - Internet allowance for work from home
+      - Remote work internet policy
+
+  - intent: remote_work_home_office
+    examples: |
+      - How to set up a secure home office?
+      - Secure home office set up.
+      - Tips for home office security
+      - Setting up a home office for remote work
+      - Home office setup guidelines
+
+  - intent: remote_work_meetings
+    examples: |
+      - What's the virtual meeting etiquette?
+      - Vitual meeting requirements?
+      - Guidelines for virtual meetings
+      - Remote meeting best practices
+      - Virtual meeting rules
+
+  - intent: remote_work_technical_issues
+    examples: |
+      - How to report technical issues when remote?
+      - Technical issues reporting ways? 
+      - Reporting remote work technical problems
+      - How do I report remote technical issues?
+      - Support for technical issues during remote work
+
+  - intent: remote_work_location_policy
+    examples: |
+      - What's the policy on remote work locations?
+      - Can I work remotely from another country?
+      - Remote work location guidelines
+      - Is remote work allowed from any location?
+      - Policy for working remotely from abroad
+
+  - intent: remote_work_balance
+    examples: |
+      - How to maintain work-life balance remotely?
+      - Ways to maintain work-life balance?
+      - Tips for remote work-life balance
+      - Work-life balance for remote employees
+      - How do I balance work and life remotely?
+
+  - intent: remote_work_tools
+    examples: |
+      - What collaboration tools are used?
+      - Tools for collaboration?
+      - Remote work collaboration tools
+      - Which tools are used for remote work?
+      - List of collaboration tools
+
+  - intent: remote_work_eligibility
+    examples: |
+      - Tell me about remote work eligibility
+      - Remote work ?
+      - Who is eligible for remote work?
+      - Remote work eligibility criteria
+      - Can I apply for remote work?
+
+  - intent: promotion_overview
+    examples: |
+      - How do promotions work?
+      - Tell me about career advancement
+      - career advancement
+      - job progression
+      - growth opportunities
+
+  - intent: promotion_cycle
+    examples: |
+      - How often are promotions reviewed?
+      - What's the promotion cycle?
+      - What's the typical waiting period for promotion?
+      - Promotion review frequency
+      - Promotion cycle details
+
+  - intent: promotion_criteria
+    examples: |
+      - How are promotion decisions made?
+      - What role does performance play in promotion?
+      - What skills are needed for [executive](promotion_level) promotion?
+      - What's needed for [manager](promotion_level) promotion?
+      - Tell me about [director](promotion_level) level requirements
+
+  - intent: promotion_fast_track
+    examples: |
+      - Tell me about fast-track promotion
+      - What is fast-track promotion?
+      - Fast-track promotion process
+      - How does fast-track promotion work?
+      - Criteria for fast-track promotion
+
+  - intent: promotion_calibration
+    examples: |
+      - What's promotion calibration?
+      - Promotion caliberation means?
+      - Explain promotion calibration
+      - What does promotion calibration involve?
+      - Promotion calibration process
+
+  - intent: promotion_preparation
+    examples: |
+      - How to prepare for career advancement?
+      - How to express interest in promotion?
+      - Preparing for promotion
+      - Steps to get ready for promotion
+      - How do I get ready for career growth?
+
+  - intent: promotion_after_effect
+    examples: |
+      - What happens after promotion?
+      - Post promotion?
+      - After promotion process
+      - What to expect after being promoted?
+      - Changes after promotion
+
+  - intent: promotion_appeal
+    examples: |
+      - Is there a promotion appeal process?
+      - Any promotion appeal process?
+      - How to appeal a promotion decision?
+      - Promotion appeal steps
+      - Can I appeal a promotion outcome?
+
+  - intent: career_opportunities
+    examples: |
+      - What career development opportunities exist?
+      - Tell me about individual development plans
+      - What skills are needed for advancement?
+      - professional development
+      - skill advancement
+
+  - intent: management_career_path
+    examples: |
+      - Tell me about the [management](career_path) track
+      - How to get management training?
+      - What's the [leadership](career_path) development program?
+      - How do I pursue a [management](career_path) career?
+      - Management career path details
+
+  - intent: technical_career_path
+    examples: |
+      - What's the [technical](career_path) specialist path?
+      - What's the [expert](career_path) career ladder?
+      - Tell me about the [technical](career_path) career path
+      - How to advance on the [technical](career_path) track?
+      - [Technical](career_path) career progression
+
+  - intent: career_guidance
+    examples: |
+      - How to develop my career here?
+      - Tell me about career counseling
+      - How to identify career goals?
+      - career guidance
+      - Advice for career growth
+
+  - intent: cross_functional_movement
+    examples: |
+      - How to request job rotation?
+      - How to get cross-functional experience?
+      - How to change to a different department?
+      - Cross-functional movement process
+      - How do I apply for job rotation?
+
+  - intent: mentoring_and_workshops
+    examples: |
+      - What mentoring programs are available?
+      - Tell me about career workshops
+      - Are there any mentoring opportunities?
+      - Information on career development workshops
+      - Mentoring and workshop details
+
+  - intent: succession_planning
+    examples: |
+      - What's succession planning?
+      - Tell me what is successful planning?
+      - Explain succession planning
+      - Succession planning process
+      - How does succession planning work?
+
+  - intent: resignation_process
+    examples: |
+      - What's the resignation process?
+      - How to submit resignation?
+      - How to apply for early release?
+      - leaving the company
+      - Steps to resign from the company
+
+  - intent: notice_period_policy
+    examples: |
+      - What's the notice period?
+      - How long is the notice period?
+      - Can notice period be reduced?
+      - Notice period requirements
+      - Minimum notice period for resignation
+
+  - intent: exit_formalities
+    examples: |
+      - Tell me about exit formalities
+      - What clearances are needed before exit?
+      - employee separation
+      - offboarding process
+      - Exit process steps
+
+  - intent: company_property_return
+    examples: |
+      - How to return company property?
+      - What do I do with my laptop before leaving?
+      - Company property return process
+      - Steps to return company assets
+      - Returning company equipment
+
+  - intent: exit_interview_process
+    examples: |
+      - What's the exit interview process?
+      - Do I need to attend an exit interview?
+      - Exit interview requirements
+      - How is the exit interview conducted?
+      - What happens in an exit interview?
+
+  - intent: final_settlement
+    examples: |
+      - How is final settlement calculated?
+      - When do I get my full and final?
+      - What is the process for final settlement?
+      - When will I receive my final dues?
+      - Final settlement calculation details
+
+  - intent: documents_after_exit
+    examples: |
+      - When do I receive experience letter?
+      - How to get relieving letter?
+      - Process to obtain experience letter
+      - When is the relieving letter issued?
+      - How do I collect my exit documents?
+
+  - intent: post_exit_benefits
+    examples: |
+      - What happens to my benefits after leaving?
+      - What happens to unvested stock options?
+      - Are there any benefits after exit?
+      - Post-exit benefits information
+      - What about my benefits after resignation?
+
+  - intent: knowledge_transfer_process
+    examples: |
+      - What's the knowledge transfer process?
+      - How to handle pending projects before leaving?
+      - Knowledge transfer steps before exit
+      - Process for handing over responsibilities
+      - How is knowledge transfer managed?
+
+  - intent: rehire_policy
+    examples: |
+      - Tell me about rehire policy
+      - Can I rejoin after leaving?
+      - Is rehire possible after resignation?
+      - Rejoining policy after exit
+      - Can ex-employees be rehired?
+
+  - intent: post_exit_professionalism
+    examples: |
+      - How to maintain professional relationships after exit?
+      - WHta is required to maintain professional relationships?
+      - Tips for professional conduct after leaving
+      - Maintaining professionalism post-exit
+      - How to keep good relations after exit?
+
+  - intent: confidentiality_overview
+    examples: |
+      - What's the confidentiality policy?
+      - What information is considered confidential?
+      - Tell me about data protection
+      - Tell me about information security
+      - proprietary protection
+      - data confidentiality
+      - What is confidential at work?
+      - Confidentiality policy details
+      - How is confidential information handled?
+      - Explain data confidentiality policy
+
+  - intent: nda_and_obligation
+    examples: |
+      - What's the NDA policy?
+      - What's my responsibility for data protection?
+      - How long does confidentiality obligation last?
+      - NDA requirements for employees
+      - What are my obligations under NDA?
+
+  - intent: sharing_and_classification
+    examples: |
+      - How to handle restricted information?
+      - How to share internal documents securely?
+      - How to classify top secret information?
+      - What information can be shared externally?
+      - What's considered proprietary information?
+
+  - intent: confidentiality_breach
+    examples: |
+      - What happens if confidentiality is breached?
+      - How to report information leaks?
+      - Consequences of confidentiality breach
+      - Reporting a breach of confidential information
+      - What to do if confidential data is leaked?
+
+  - intent: document_management
+    examples: |
+      - What's the document retention policy?
+      - How to dispose of confidential materials?
+      - Tell me about secure communication channels
+      - Document management procedures
+      - How are documents securely stored?
+
+  - intent: conflict_policy_overview
+    examples: |
+      - What's the conflict of interest policy?
+      - Tell me about outside employment policy
+      - What's the ethics committee's role?
+      - ethical guidelines
+      - interest declarations
+
+  - intent: conflict_disclosure_process
+    examples: |
+      - How to disclose [financial](conflict_type) conflicts?
+      - How often to disclose conflicts?
+      - What happens after conflict disclosure?
+      - disclosure requirements
+      - How to report potential conflicts?
+
+  - intent: conflict_financial
+    examples: |
+      - Tell me about investment restrictions
+      - What's considered [political](conflict_type) conflict of interest?
+      - What is a financial conflict of interest?
+      - Financial conflict disclosure process
+      - How to report financial conflicts?
+
+  - intent: conflict_personal
+    examples: |
+      - What constitutes a [personal](conflict_type) conflict?
+      - How to manage [family](conflict_type) conflicts in workplace?
+      - How to handle [business](conflict_type) relationships with relatives?
+      - Managing personal conflicts at work
+      - Examples of personal conflicts of interest
+
+  - intent: conflict_professional_relationships
+    examples: |
+      - Tell me about vendor relationship policies
+      - How to handle job offers from competitors?
+      - What's the policy on board memberships?
+      - Professional relationship conflict guidelines
+      - Dealing with professional conflicts of interest
+
+  - intent: conflict_resolution_process
+    examples: |
+      - What's the recusal process for conflicts?
+      - What's the gift acceptance policy?
+      - Conflict resolution steps
+      - How are conflicts of interest resolved?
+      - Process for resolving conflicts at work
+
+  - intent: wellness_overview
+    examples: |
+      - Tell me about wellness programs
+      - employee health initiatives
+      - wellbeing support
+      - mental health resources
+      - Overview of wellness benefits
+
+  - intent: wellness_fitness_facilities
+    examples: |
+      - What fitness facilities are available?
+      - Are there gym facilities at the office?
+      - Do we have access to fitness centers?
+      - Tell me about onsite workout options
+      - Fitness options for employees
+
+  - intent: wellness_mental_health_support
+    examples: |
+      - How to join mental health initiatives?
+      - What support is available for mental health?
+      - Do we have stress relief programs?
+      - Help for anxiety or depression at work
+      - Mental health support services
+
+
+  - intent: wellness_health_checkups
+    examples: |
+      - Tell me about health checkup programs
+      - Are annual health screenings provided?
+      - Is medical screening available for employees?
+      - What are the checkup benefits?
+      - Are regular health checkups offered?
+
+  - intent: wellness_assistance_program
+    examples: |
+      - What's the employee assistance program?
+      - Tell me about the EAP
+      - What is covered under assistance program?
+      - Is there support for personal problems?
+      - Employee assistance program details
+
+  - intent: wellness_counseling_services
+    examples: |
+      - How to access counseling services?
+      - Are counseling sessions free?
+      - Where can I find a counselor?
+      - Who to contact for mental health counseling?
+      - Counseling service availability
+
+  - intent: wellness_stress_management
+    examples: |
+      - What stress management resources exist?
+      - How to handle stress at Tata Steel?
+      - Are there workshops on stress relief?
+      - Stress reduction programs at work
+      - Managing stress at the workplace
+
+  - intent: wellness_work_life_balance
+    examples: |
+      - Tell me about work-life balance support
+      - What initiatives help with work-life balance?
+      - Is there any flexibility in work timings?
+      - Support for family commitments
+      - Work-life balance programs
+
+  - intent: wellness_yoga_classes
+    examples: |
+      - How to sign up for yoga classes?
+      - Is there a yoga program in the office?
+      - When are yoga sessions held?
+      - Yoga at workplace
+      - Office yoga class schedule
+
+  - intent: wellness_nutrition_guidance
+    examples: |
+      - What nutrition guidance is available?
+      - Are diet consultations offered?
+      - Any programs for healthy eating?
+      - Nutrition workshops
+      - Healthy eating guidance at work
+
+  - intent: wellness_challenges_participation
+    examples: |
+      - How to participate in wellness challenges?
+      - What are the ongoing fitness challenges?
+      - How can I join health competitions?
+      - Wellness challenge registration
+      - Fitness challenge participation process
+
+  - intent: wellness_screenings
+    examples: |
+      - What's covered in health screenings?
+      - What medical conditions are checked?
+      - How often are health checkups conducted?
+      - Free health tests offered?
+      - Health screening frequency
+
+
+  - intent: wellness_ergonomics_support
+    examples: |
+      - Tell me about ergonomics support
+      - Are there ergonomic assessments?
+      - How to get ergonomic equipment?
+      - Posture and workstation support
+      - Ergonomic support for employees
+
+  - intent: wellness_mindfulness_program
+    examples: |
+      - What's the mindfulness program?
+      - Any mindfulness activities available?
+      - Are meditation sessions offered?
+      - Mindfulness for employees
+      - Mindfulness sessions at work
+
+  - intent: wellness_activity_tracking
+    examples: |
+      - How to track wellness activities?
+      - Where do I log my fitness efforts?
+      - Is there a tracking app for wellness?
+      - Record health activities
+      - Wellness activity tracking options
+
+  - intent: wellness_incentives
+    examples: |
+      - What incentives exist for wellness participation?
+      - Are there rewards for staying fit?
+      - Do we get benefits for joining programs?
+      - Health initiative prizes
+      - Wellness participation rewards
+
+  - intent: wellness_disease_prevention
+    examples: |
+      - Tell me about disease prevention programs
+      - Are vaccinations provided?
+      - What steps are taken to prevent illness?
+      - Preventive health care initiatives
+      - Disease prevention support at work
+
+  - intent: compensation_overview
+    examples: |
+      - How is salary structured?
+      - What's included in compensation package?
+      - salary components
+      - compensation pay structure
+      - remuneration details
+
+  - intent: compensation_basic_pay
+    examples: |
+      - Tell me about basic pay calculation
+      - How is basic pay determined?
+      - What is my basic salary?
+      - Is basic pay fixed or variable?
+      - Basic pay details
+
+  - intent: compensation_variable_pay
+    examples: |
+      - How is compensation variable pay determined?
+      - What's the variable pay policy?
+      - Tell me about variable component in salary
+      - Performance-linked variable pay?
+      - Variable pay calculation
+
+  - intent: compensation_bonus
+    examples: |
+      - Tell me about bonus calculations
+      - How are bonuses paid?
+      - What are annual bonus criteria?
+      - bonus payout policy
+      - Bonus payment process
+
+  - intent: compensation_allowances
+    examples: |
+      - What allowances are included in CTC?
+      - How are special allowances determined?
+      - What's the house rent allowance policy?
+      - Tell me about meal allowance
+      - Are travel or shift allowances included?
+
+  - intent: compensation_increments
+    examples: |
+      - How are increments decided?
+      - What's the salary revision cycle?
+      - When do increments happen?
+      - Who approves salary hikes?
+      - Increment approval process
+
+
+  - intent: compensation_performance_incentives
+    examples: |
+      - Tell me about performance incentives
+      - How are incentives linked to KPIs?
+      - What are the incentive eligibility rules?
+      - Annual incentive structure?
+      - How do performance incentives work?
+
+  - intent: compensation_overtime_payments
+    examples: |
+      - How are compensation overtime payments calculated?
+      - Is overtime included in salary?
+      - What’s the formula for overtime?
+      - Weekend overtime in salary?
+      - Overtime payment calculation details
+
+  - intent: compensation_deductions
+    examples: |
+      - What deductions apply to salary?
+      - What taxes are deducted from my pay?
+      - Why is PF or ESI deducted?
+      - Salary slip deduction breakdown?
+      - List of salary deductions
+
+  - intent: compensation_advance_salary
+    examples: |
+      - What's the policy on advance salary?
+      - Can I request early salary credit?
+      - Salary advance request process
+      - Who approves salary advance?
+      - How to apply for advance salary?
+
+  - intent: compensation_final_settlement
+    examples: |
+      - How is final compensation settlement calculated?
+      - What is included in final payout?
+      - When will I get my full and final?
+      - F&F process at resignation?
+      - Final settlement payment details
+
+  - intent: compensation_retention_bonus
+    examples: |
+      - Tell me about retention bonus
+      - When is retention bonus paid?
+      - How does retention bonus work?
+      - Conditions for getting retention bonus?
+      - Retention bonus eligibility
+
+  - intent: overtime_policy_general
+    examples: |
+      - What's the overtime policy?
+      - What's the overtime policy for exempt employees?
+      - extra hours compensation
+      - working beyond schedule
+      - additional time payment
+
+  - intent: overtime_eligibility
+    examples: |
+      - Who is eligible for overtime?
+      - Am I eligible for overtime pay?
+      - Overtime eligibility criteria
+      - Who can get overtime?
+      - Eligibility for overtime payments
+
+  - intent: overtime_calculation
+    examples: |
+      - How is overtime calculated?
+      - What's the overtime rate?
+      - Is there a cap on overtime hours?
+      - Overtime calculation method
+      - How do you compute overtime pay?
+
+  - intent: overtime_claim_process
+    examples: |
+      - How to claim overtime hours?
+      - How to record overtime work?
+      - What documentation is needed for overtime?
+      - Overtime claim submission process
+      - Steps to claim overtime
+
+  - intent: overtime_approval
+    examples: |
+      - What's the approval process for overtime?
+      - Do I need manager approval for overtime?
+      - Overtime approval steps
+      - Who approves overtime?
+      - Approval needed for overtime work
+
+  - intent: overtime_types
+    examples: |
+      - How is weekend overtime handled?
+      - Tell me about holiday overtime compensation
+      - What's considered emergency overtime?
+      - Types of overtime pay
+      - Overtime for holidays and emergencies
+
+  - intent: overtime_payment_timing
+    examples: |
+      - When is overtime paid?
+      - Overtime will be received when?
+      - Overtime payment schedule
+      - When do I get paid for overtime?
+      - Overtime payout timing
+
+  - intent: compensatory_off_policy
+    examples: |
+      - What's the compensatory off policy?
+      - How to avoid excessive overtime?
+      - Comp off rules
+      - Compensatory leave policy
+      - Comp off eligibility
+
+  - intent: shift_differential_policy
+    examples: |
+      - Tell me about shift differential.
+      - What is shift differential.
+      - Shift differential policy details
+      - How does shift differential work?
+      - Shift allowance information
+
+  - intent: relocation_policy_general
+    examples: |
+      - What's the relocation policy?
+      - Tell me about relocation assistance
+      - transfer benefits
+      - moving assistance
+      - geographic reassignment
+
+  - intent: relocation_expenses_covered
+    examples: |
+      - What expenses are covered during transfer?
+      - How are moving expenses handled?
+      - What's the tax treatment of relocation benefits?
+      - How to claim relocation expenses?
+      - Which relocation costs are reimbursed?
+
+  - intent: relocation_application_process
+    examples: |
+      - How to apply for relocation?
+      - Relocation apply procedure.
+      - What is the process to apply for relocation?
+      - Steps to apply for transfer
+      - Relocation application steps
+
+  - intent: housing_and_accommodation
+    examples: |
+      - What's the housing allowance during transfer?
+      - What's the temporary accommodation policy?
+      - How long is temporary housing provided?
+      - Temporary accommodation duration
+      - Housing benefits for transferred employees
+
+  - intent: settling_and_transport_support
+    examples: |
+      - What's the settling-in allowance?
+      - How to arrange for household goods transport?
+      - Tell me about location allowance
+      - Support for moving household items
+      - Settling allowance details
+
+  - intent: family_and_dependents_support
+    examples: |
+      - What assistance for family relocation?
+      - Tell me about school search assistance
+      - Family support during transfer
+      - Help for relocating dependents
+      - Assistance with family relocation needs
+
+  - intent: international_relocation
+    examples: |
+      - What's the policy for international relocations?
+      - How to get visa support for relocation?
+      - International transfer process
+      - Visa assistance for global relocation
+      - Policy for overseas relocation
+
+  - intent: travel_policy_general
+    examples: |
+      - What's the business travel policy?
+      - business trip guidelines
+      - official journey rules
+      - Company policy for business travel
+      - Business travel regulations
+
+  - intent: travel_booking_process
+    examples: |
+      - How to book business trips?
+      - How many days before to book travel?
+      - Booking process for official travel
+      - Steps to book business travel
+      - Advance booking requirements for trips
+
+  - intent: travel_allowances
+    examples: |
+      - What's the per diem allowance?
+      - travel allowances
+      - Allowance for business travel
+      - Per diem policy
+      - What are the travel allowance rates?
+
+  - intent: travel_reimbursements_and_claims
+    examples: |
+      - Tell me about travel reimbursements
+      - How to submit travel expenses?
+      - What documentation is needed for travel claims?
+      - Travel expense claim process
+      - How to get reimbursed for travel?
+
+  - intent: travel_class_guidelines
+    examples: |
+      - What [class](travel_class) of travel is approved?
+      - Tell me about [economy](travel_class) travel guidelines
+      - Approved [business](travel_class) travel class
+      - What are the [travel class](travel_class) rules?
+      - [First class](travel_class) travel policy
+
+  - intent: travel_insurance_and_advance
+    examples: |
+      - What's covered in travel insurance?
+      - How to get travel advances?
+      - Travel insurance policy details
+      - Advance payment for business trips
+      - Insurance coverage for official travel
+
+  - intent: international_travel_approval
+    examples: |
+      - What's the international travel approval process?
+      - How to arrange for visa for business travel?
+      - Approval needed for overseas trips
+      - International travel permission process
+      - Visa process for business travel
+
+  - intent: business_personal_combination
+    examples: |
+      - What's the policy on extending business trips?
+      - Tell me about combining personal and business travel
+      - Can I add personal days to a business trip?
+      - Combining vacation with business travel
+      - Policy for mixing personal and official travel
+
+  - intent: local_transportation
+    examples: |
+      - What's the local transportation policy?
+      - Policy of local transportation.
+      - Local travel guidelines
+      - Company policy for city travel
+      - Rules for local transportation
+
+  - intent: recognition_program_overview
+    examples: |
+      - Tell me about recognition programs
+      - appreciation initiatives
+      - employee awards
+      - achievement recognition
+      - Overview of employee recognition
+
+  - intent: recognition_nomination_process
+    examples: |
+      - How to nominate someone for [innovation](recognition_category) award?
+      - What's the nomination process for awards?
+      - Award nomination steps
+      - How do I nominate a colleague for recognition?
+      - Nomination process for [safety](recognition_category) awards
+
+  - intent: recognition_award_categories
+    examples: |
+      - What [performance](recognition_category) awards exist?
+      - Tell me about [long service](recognition_category) recognition
+      - Tell me about the [safety](recognition_category) recognition program
+      - How are [customer service](recognition_category) achievements recognized?
+      - Tell me about [quality](recognition_category) achievement awards
+
+  - intent: spot_award_and_peer_recognition
+    examples: |
+      - What's the spot award process?
+      - Tell me about peer recognition options
+      - How to recognize team members?
+      - Spot recognition for employees
+      - Peer-to-peer recognition process
+
+  - intent: employee_of_the_month
+    examples: |
+      - What's the employee of the month program?
+      - Employee of the month?
+      - How is employee of the month selected?
+      - Employee of the month criteria
+      - Recognition for employee of the month
+
+  - intent: chairman_award
+    examples: |
+      - What's the Chairman's award?
+      - Chairman award?
+      - Chairman's award details
+      - How to win the Chairman's award?
+      - Chairman's award eligibility
+
+  - intent: recognition_rewards_and_frequency
+    examples: |
+      - How are employees rewarded?
+      - What rewards come with recognition?
+      - How often are awards presented?
+      - Recognition reward frequency
+      - Types of rewards for recognition
+
+  - intent: recognition_culture_promotion
+    examples: |
+      - How to promote recognition culture?
+      - Recognition culture promotion.
+      - Ways to encourage recognition
+      - Building a culture of recognition
+      - Recognition culture initiatives
+
+  - lookup: conflict_type
+    examples: |
+      - financial
+      - personal
+      - business
+      - political
+      - family
+      - professional
+      - investment
+      - relationship
+      - outside employment
+      - vendor relationship
+
+  - lookup: wellness_program
+    examples: |
+      - fitness
+      - mental health
+      - health checkup
+      - stress management
+      - work-life balance
+      - yoga
+      - nutrition
+      - ergonomics
+      - mindfulness
+      - disease prevention
+      - smoking cessation
+      - weight management
+      - health coaching
+
+  - lookup: compensation_component
+    examples: |
+      - basic pay
+      - variable pay
+      - bonus
+      - increments
+      - performance incentives
+      - overtime payments
+      - house rent allowance
+      - meal allowance
+      - special allowances
+      - advance salary
+      - final settlement
+      - retention bonus
+      - travel allowance
+      - medical allowance
+      - provident fund
+
+  - lookup: travel_class
+    examples: |
+      - economy
+      - business
+      - first class
+      - premium economy
+      - standard
+      - executive
+      - sleeper
+      - AC
+      - non-AC
+
+  - lookup: recognition_category
+    examples: |
+      - innovation
+      - performance
+      - long service
+      - safety
+      - customer service
+      - quality
+      - leadership
+      - teamwork
+      - cost saving
+      - excellence
+      - social responsibility
+      - sustainability
+
+  - lookup: policy_type
+    examples: |
+      - work from home
+      - dress code
+      - code of conduct
+      - attendance policy
+      - workplace ethics
+      - remote working
+      - employee benefits
+      - overtime
+      - performance evaluation
+      - sexual harassment
+      - employee grievance
+      - internal job postings
+      - non-disclosure
+      - disciplinary
+      - travel
+      - expenses
+
+  - lookup: benefit_type
+    examples: |
+      - health insurance
+      - educational assistance
+      - retirement benefits
+      - maternity benefits
+      - medical reimbursement
+      - wellness programs
+      - employee discounts
+      - meal subsidy
+      - transportation benefits
+      - housing loan scheme
+      - childcare benefits
+      - leave benefits
+      - life insurance
+      - employee assistance program
+      - recreational facilities
+      - skill development
+
+  - lookup: leave_type
+    examples: |
+      - vacation
+      - sick leave
+      - emergency leave
+      - maternity leave
+      - paternity leave
+      - compensatory off
+      - unpaid leave
+      - study leave
+      - bereavement leave
+      - half-day leave
+      - earned leave
+      - personal leave
+      - casual leave
+      - medical leave
+      - annual leave
+      - sabbatical
+
+  - lookup: training_type
+    examples: |
+      - technical training
+      - management training
+      - certification courses
+      - skill development
+      - safety training
+      - leadership training
+      - new employee orientation
+      - e-learning
+      - higher education
+      - cross-functional
+      - compliance training
+      - soft skills
+      - professional development
+
+  - lookup: product_type
+    examples: |
+      - TMT bars
+      - steel
+      - beams
+      - products
+      - steel plates
+      - H-beams
+      - rebars
+      - steel bars
+      - galvanized sheets
+      - wire rods
+      - construction steel
+      - wire rod
+      - cold rolled
+      - hot rolled
+      - flat products
+      - rebar
+      - coils
+      - automotive steel
+
+  - lookup: location_name
+    examples: |
+      - Mumbai
+      - Jamshedpur
+      - Europe
+      - India
+      - Kalinganagar
+      - Delhi
+      - Kolkata
+      - UK
+      - Netherlands
+      - Singapore
+      - Thailand
+      - China
+      - Pune
+      - Bangalore
+      - Chennai
+
+  - lookup: it_issue
+    examples: |
+      - computer
+      - email
+      - network
+      - software
+      - intranet
+      - system
+      - VPN access
+      - printer
+      - video conferencing
+      - files
+      - backup
+      - internet
+      - laptop
+      - password
+      - application
+      - server
+      - hardware
+
+  - lookup: performance_rating
+    examples: |
+      - outstanding
+      - excellent
+      - average
+      - exceptional
+      - below expectations
+      - meets expectations
+      - exceeds expectations
+      - needs improvement
+      - unsatisfactory
+      - superior
+
+  - lookup: harassment_type
+    examples: |
+      - sexual
+      - workplace
+      - bullying
+      - verbal
+      - racial
+      - online
+      - physical
+      - psychological
+      - gender-based
+      - electronic
+      - stalking
+      - intimidation
+
+  - lookup: grievance_type
+    examples: |
+      - salary
+      - workplace
+      - manager
+      - discrimination
+      - working conditions
+      - peer conflict
+      - benefits
+      - promotion
+      - workload
+      - facilities
+      - communication
+      - health and safety
+
+  - lookup: disciplinary_issue
+    examples: |
+      - attendance
+      - misconduct
+      - gross misconduct
+      - performance
+      - integrity
+      - insubordination
+      - negligence
+      - harassment
+      - policy violation
+      - confidentiality breach
+      - theft
+      - fraud
+
+  - lookup: promotion_level
+    examples: |
+      - manager
+      - senior
+      - executive
+      - director
+      - team lead
+      - supervisor
+      - assistant manager
+      - general manager
+      - vice president
+      - CXO
+
+  - lookup: career_path
+    examples: |
+      - management
+      - technical
+      - leadership
+      - expert
+      - specialist
+      - individual contributor
+      - research
+      - sales
+      - operations
+      - business development
+
+  - lookup: confidentiality_level
+    examples: |
+      - restricted
+      - confidential
+      - internal
+      - top secret
+      - proprietary
+      - public
+      - sensitive
+      - classified
+      - private
+      - for internal use only
